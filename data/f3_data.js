@@ -1,5 +1,5 @@
 // Auto-generated from data/membros_encontrados.json
-// Total: 213 entries, mainId: virtual_root
+// Total: 221 entries, mainId: virtual_root
 const F3_DATA = [
 {
     "id": "auto_9",
@@ -170,7 +170,7 @@ const F3_DATA = [
             "auto_17"
         ],
         "parents": [
-            "virtual_1002"
+            "virtual_1001"
         ]
     }
 },
@@ -261,6 +261,24 @@ const F3_DATA = [
         "notas": "Testemunha no casamento de Oicazi Souza da Silva × Hermisa da Silva (10/12/1941, Amargosa) · sobrenome Vaz = possível ramo Vaz Sodré"
     },
     "rels": {
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "auto_29",
+    "data": {
+        "first name": "Epifânio",
+        "last name": "",
+        "gender": "M",
+        "nome completo": "Epifânio",
+        "confiabilidade": "hipotética"
+    },
+    "rels": {
+        "spouses": [
+            "a151"
+        ],
         "parents": [
             "virtual_1001"
         ]
@@ -710,7 +728,26 @@ const F3_DATA = [
             "a159"
         ],
         "parents": [
-            "virtual_1002"
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a160",
+    "data": {
+        "first name": "Maria",
+        "last name": "Francisca Sodré",
+        "gender": "F",
+        "nome completo": "Maria Francisca Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Tataravó informada de Bianca de Jesus Sodré; mãe de Oscar Sodré."
+    },
+    "rels": {
+        "children": [
+            "a161"
+        ],
+        "parents": [
+            "virtual_1001"
         ]
     }
 },
@@ -1215,7 +1252,7 @@ const F3_DATA = [
             "a159"
         ],
         "parents": [
-            "virtual_1001"
+            "virtual_1002"
         ]
     }
 },
@@ -1695,6 +1732,29 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a162",
+    "data": {
+        "first name": "Maria",
+        "last name": "Luiza de Jesus Sodré",
+        "gender": "F",
+        "nome completo": "Maria Luiza de Jesus Sodré",
+        "birthday": "1952",
+        "confiabilidade": "confirmada",
+        "notas": "Avó informada de Bianca de Jesus Sodré; mãe de Solange de Jesus Sodré. Casada com Raimundo Guilherme Sodré. Data de nascimento informada; filiação ainda não identificada."
+    },
+    "rels": {
+        "spouses": [
+            "a163"
+        ],
+        "children": [
+            "a164"
+        ],
+        "parents": [
+            "virtual_1002"
+        ]
+    }
+},
+{
     "id": "a109",
     "data": {
         "first name": "Maria",
@@ -1740,6 +1800,27 @@ const F3_DATA = [
         "parents": [
             "fs1",
             "auto_6"
+        ]
+    }
+},
+{
+    "id": "a161",
+    "data": {
+        "first name": "Oscar",
+        "last name": "Sodré",
+        "gender": "M",
+        "nome completo": "Oscar Sodré",
+        "birthday": "1881",
+        "confiabilidade": "confirmada",
+        "notas": "Tataravô informado de Bianca de Jesus Sodré; filho de Maria Francisca Sodré; pai de Raimundo Guilherme Sodré e de outro filho também chamado Oscar. Registro FamilySearch: nascido em 1881; óbito em 09/06/1946, São Gonçalo/RJ. Registro de nascimento de 22/07/1906 em São Gonçalo também lista Oscar Sodré e Maria dos Anjos Garcia como pais de uma pessoa identificada apenas como “dos Anjos Sodré”; vínculo desse registro aos demais filhos ainda requer confirmação."
+    },
+    "rels": {
+        "parents": [
+            "a160"
+        ],
+        "children": [
+            "a163",
+            "a166"
         ]
     }
 },
@@ -2198,6 +2279,22 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a166",
+    "data": {
+        "first name": "Oscar",
+        "last name": "Sodré (filho)",
+        "gender": "M",
+        "nome completo": "Oscar Sodré (filho)",
+        "confiabilidade": "confirmada",
+        "notas": "Irmão de Raimundo Guilherme Sodré e filho de Oscar Sodré (1881–1946). “(filho)” é qualificador editorial para distingui-lo do pai; nome civil completo e mãe ainda não identificados."
+    },
+    "rels": {
+        "parents": [
+            "a161"
+        ]
+    }
+},
+{
     "id": "f8",
     "data": {
         "first name": "Otávia",
@@ -2236,6 +2333,29 @@ const F3_DATA = [
             "a104",
             "a105",
             "a106"
+        ]
+    }
+},
+{
+    "id": "a163",
+    "data": {
+        "first name": "Raimundo",
+        "last name": "Guilherme Sodré",
+        "gender": "M",
+        "nome completo": "Raimundo Guilherme Sodré",
+        "birthday": "1944",
+        "confiabilidade": "confirmada",
+        "notas": "Avô informado de Bianca de Jesus Sodré; filho de Oscar Sodré (1881–1946) e irmão de outro Oscar Sodré. Pai de Solange de Jesus Sodré. Data de nascimento informada; mãe ainda não identificada."
+    },
+    "rels": {
+        "parents": [
+            "a161"
+        ],
+        "spouses": [
+            "a162"
+        ],
+        "children": [
+            "a164"
         ]
     }
 },
@@ -3069,6 +3189,26 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a164",
+    "data": {
+        "first name": "Solange",
+        "last name": "de Jesus Sodré",
+        "gender": "F",
+        "nome completo": "Solange de Jesus Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Mãe informada de Bianca de Jesus Sodré; filha de Raimundo Guilherme Sodré e Maria Luiza de Jesus Sodré."
+    },
+    "rels": {
+        "parents": [
+            "a163",
+            "a162"
+        ],
+        "children": [
+            "a165"
+        ]
+    }
+},
+{
     "id": "b3",
     "data": {
         "first name": "Tereza",
@@ -3353,6 +3493,22 @@ const F3_DATA = [
         ],
         "children": [
             "a147"
+        ]
+    }
+},
+{
+    "id": "a165",
+    "data": {
+        "first name": "Bianca",
+        "last name": "de Jesus Sodré",
+        "gender": "F",
+        "nome completo": "Bianca de Jesus Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Filha de Solange de Jesus Sodré; outro genitor ainda não identificado."
+    },
+    "rels": {
+        "parents": [
+            "a164"
         ]
     }
 },
@@ -3891,8 +4047,11 @@ const F3_DATA = [
             "fs10",
             "fs12",
             "fs13",
+            "a150",
             "fs18",
             "fs19",
+            "a151",
+            "a160",
             "auto_1",
             "auto_2",
             "auto_3",
@@ -3920,7 +4079,7 @@ const F3_DATA = [
             "auto_26",
             "auto_27",
             "auto_28",
-            "a152"
+            "auto_29"
         ],
         "parents": [
             "virtual_root"
@@ -3944,9 +4103,9 @@ const F3_DATA = [
             "carmelinda_sp",
             "carlos_alzira_pai",
             "euflozina_alzira_mae",
+            "a152",
             "a154",
-            "a150",
-            "a151"
+            "a162"
         ],
         "parents": [
             "virtual_root"
@@ -4013,4 +4172,5 @@ const F3_DATA = [
     }
 }
 ];
+
 const F3_MAIN_ID = 'virtual_root';

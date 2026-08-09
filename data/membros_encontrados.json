@@ -145,7 +145,7 @@
   },
   {
     "id": "f7",
-    "nome_completo": "José Gramilo Sudré (\"Zeca\")",
+    "nome_completo": "José Gramilo Sodré",
     "nascimento": null,
     "falecimento": null,
     "pais": [
@@ -1172,8 +1172,8 @@
   {
     "id": "valdivino",
     "nome_completo": "Valdivino",
-    "nascimento": "",
-    "falecimento": "",
+    "nascimento": null,
+    "falecimento": null,
     "pais": [
       "Isabel Rosa Sodré",
       "Maximiano José de Souza"
@@ -1182,12 +1182,13 @@
     "fonte": "Memória oral (família, jun 2026) · atualizado jun 2026",
     "confiabilidade": "confirmada",
     "data_registro": "2026-06-26",
-    "notas": "casou com Alzira Santos Sodré · 9 filhos: Ana Rita, Ana Maria, Ana Quitéria, Ana Angélica, Valvir, Valmir ✝, João Carlos, Wanderley ✝, Rosana · filho de Isabel Rosa Sodré × Maximiano José de Souza · sexo: masculino (confirmado por Ricardo, jun 2026)"
+    "notas": "casou com Alzira Santos Sodré · 9 filhos: Ana Rita, Ana Maria, Ana Quitéria, Ana Angélica, Valvir, Valmir ✝, João Carlos, Wanderley ✝, Rosana · filho de Isabel Rosa Sodré × Maximiano José de Souza · sexo: masculino (confirmado por Ricardo, jun 2026)",
+    "geracao": 4
   },
   {
     "nome_completo": "Alice dos Santos",
-    "nascimento": "",
-    "falecimento": "",
+    "nascimento": null,
+    "falecimento": null,
     "pais": null,
     "conjuge": "Marcos Freire de Andrade (1ª esposa)",
     "fonte": "Memória oral (família, jun 2026)",
@@ -1199,28 +1200,35 @@
   },
   {
     "nome_completo": "Marcos Freire de Andrade",
-    "nascimento": "",
-    "falecimento": "",
-    "pais": [],
-    "conjuge": "1) Alice dos Santos; 2) Florença Reis Andrade",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": [
+      "Alice dos Santos",
+      "Florença Reis Andrade"
+    ],
     "fonte": "Memória oral (família, jun 2026)",
     "confiabilidade": "confirmada",
-    "notas": "2 casamentos"
+    "notas": "2 casamentos",
+    "id": "a169",
+    "geracao": 2
   },
   {
     "nome_completo": "Florença Reis Andrade",
-    "nascimento": "",
-    "falecimento": "",
-    "pais": [],
-    "conjuge": "Marcos Freire de Andrade (2ª esposa)",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Marcos Freire de Andrade",
     "fonte": "Memória oral (família, jun 2026)",
     "confiabilidade": "confirmada",
-    "notas": ""
+    "notas": "2ª esposa de Marcos Freire de Andrade",
+    "id": "a170",
+    "geracao": 2
   },
   {
     "nome_completo": "Magno Reis Andrade",
-    "nascimento": "",
-    "falecimento": "",
+    "nascimento": null,
+    "falecimento": null,
     "pais": [
       "Marcos Freire de Andrade",
       "Florença Reis Andrade"
@@ -1228,12 +1236,14 @@
     "conjuge": "",
     "fonte": "Memória oral (família, jun 2026)",
     "confiabilidade": "provável",
-    "notas": "Filho do 2º casamento de Marcos"
+    "notas": "Filho do 2º casamento de Marcos",
+    "id": "a171",
+    "geracao": 3
   },
   {
     "nome_completo": "Iêda Reis Andrade",
-    "nascimento": "",
-    "falecimento": "",
+    "nascimento": null,
+    "falecimento": null,
     "pais": [
       "Marcos Freire de Andrade",
       "Florença Reis Andrade"
@@ -1241,12 +1251,14 @@
     "conjuge": "",
     "fonte": "Memória oral (família, jun 2026)",
     "confiabilidade": "provável",
-    "notas": "Filha do 2º casamento de Marcos"
+    "notas": "Filha do 2º casamento de Marcos",
+    "id": "a172",
+    "geracao": 3
   },
   {
     "nome_completo": "Magnaldo Reis Andrade",
-    "nascimento": "",
-    "falecimento": "",
+    "nascimento": null,
+    "falecimento": null,
     "pais": [
       "Marcos Freire de Andrade",
       "Florença Reis Andrade"
@@ -1254,7 +1266,9 @@
     "conjuge": "Veralúcia Sodré (1ª esposa)",
     "fonte": "Memória oral (família, jun 2026)",
     "confiabilidade": "confirmada",
-    "notas": "Filho do 2º casamento de Marcos. 1ª esposa: Veralúcia Sodré (n. 30/09/1955)"
+    "notas": "Filho do 2º casamento de Marcos. 1ª esposa: Veralúcia Sodré (n. 30/09/1955)",
+    "id": "a173",
+    "geracao": 3
   },
   {
     "nome_completo": "Arlenô Gramilo Sodré",
@@ -1449,7 +1463,7 @@
   {
     "nome_completo": "Cleide",
     "pais": [
-      "José Gramilo Sodré (\"Zeca\")"
+      "José Gramilo Sodré"
     ],
     "conjuge": null,
     "fonte": "Árvore genealógica (site)",
@@ -1460,7 +1474,7 @@
   {
     "nome_completo": "Ione Rosa Sudré",
     "pais": [
-      "José Gramilo Sodré (\"Zeca\")"
+      "José Gramilo Sodré"
     ],
     "conjuge": null,
     "fonte": "Árvore genealógica (site)",
@@ -1472,7 +1486,7 @@
   {
     "nome_completo": "Maria Rita",
     "pais": [
-      "José Gramilo Sodré (\"Zeca\")"
+      "José Gramilo Sodré"
     ],
     "conjuge": null,
     "fonte": "Árvore genealógica (site)",
@@ -1605,7 +1619,7 @@
   {
     "nome_completo": "Alfredo Neto",
     "pais": [
-      "Valdeci (Sísio)",
+      "Valdeci (apelido: Sísio)",
       null
     ],
     "conjuge": null,
@@ -1631,8 +1645,8 @@
   {
     "id": "f10b",
     "nome_completo": "Maximiano José de Souza",
-    "nascimento": "",
-    "falecimento": "",
+    "nascimento": null,
+    "falecimento": null,
     "pais": null,
     "conjuge": "Isabel Rosa Sodré",
     "fonte": "Memória oral (família)",
@@ -1652,7 +1666,8 @@
     "conjuge": "Etelvina Rosa Souza (\"Tezinha\")",
     "fonte": "Certidão de nascimento de Admilson; memória oral (família, jun 2026)",
     "confiabilidade": "confirmada",
-    "notas": "Avós paternos de Admilson confirmados na certidão: Manuel Ribeiro Sodré e Mariana Rosa de Jesus"
+    "notas": "Avós paternos de Admilson confirmados na certidão: Manuel Ribeiro Sodré e Mariana Rosa de Jesus",
+    "geracao": 4
   },
   {
     "id": "12",
@@ -1665,7 +1680,8 @@
     ],
     "fonte": "Certidão de nascimento; memória oral (família, jun 2026)",
     "confiabilidade": "confirmada",
-    "notas": "Nascido em Aiquara/BA. Avós paternos: Manuel Ribeiro Sodré e Mariana Rosa de Jesus."
+    "notas": "Nascido em Aiquara/BA. Avós paternos: Manuel Ribeiro Sodré e Mariana Rosa de Jesus.",
+    "geracao": 5
   },
   {
     "id": "fs15",
@@ -1780,7 +1796,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "hipotética",
-    "geracao": 2,
+    "geracao": 3,
     "ordem_filho": null,
     "notas": "Parentesco confirmado em jun 2026 por Ricardo Andrade: filho de Antenor Soares Pereira × Carmerina Sodré Pereira (irmão de Deusdete Pereira Sodré, possivelmente também irmão de Valdomiro Gramilio Sodré). Sobrenome 'Gramilio' = grafia familiar para Gramilo/Gramilu (mesmo padrão que 'Sudré' = Sodré). NÃO conectar filhos do séc. XIX diretamente — provável homônimo. Sobrenome 'Gramilio' é grafia familiar (mesmo padrão de erro cartorário que 'Sudré' e 'Sodré'): possível homônimo ou variante de Gramilo · sem confirmação de pais · avô da prima de Ibitupan · voluntário para fundir com ramos oficiais"
   },
@@ -1797,7 +1813,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "hipotética",
-    "geracao": 2,
+    "geracao": 3,
     "ordem_filho": null,
     "notas": "Parentesco provável em jun 2026: Ricardo Andrade sugeriu irmandade com Deusdete Pereira Sodré e Valdenor Gramilio Sodré. Pais hipotéticos: Antenor Soares Pereira × Carmerina Sodré Pereira. Pai de Valdemar de Jesus Sodré. Sobrenome 'Gramilio' = grafia familiar para Gramilo. Irmão de Valdenor Gramilio Sodré · 'Gramilio' = grafia familiar para Gramilo/Gramilu · sem confirmação de pais · pai de Valdemar de Jesus Sodré"
   },
@@ -1814,7 +1830,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "hipotética",
-    "geracao": 3,
+    "geracao": 4,
     "ordem_filho": null,
     "notas": "Filho de Valdomiro Gramilio Sodré · nome 'de Jesus' = provavelmente padroeiro da pia batismal, não sobrenome do cônjuge — confirmar documentação"
   },
@@ -1832,7 +1848,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-29",
     "confiabilidade": "provável",
-    "geracao": 3,
+    "geracao": 4,
     "ordem_filho": null,
     "notas": "Casou com Valdivino (filho de Isabel Rosa Sodré × Maximiano José de Souza) · pais: Carlos × Euflozina (confirmado por memória oral, jun 2026) · avós maternos de Valvir e demais filhos de Valdivino × Alzira · sobrenome 'Santos' possivelmente alusão à família materna de Marcelo (Alice / Atanagilda Odete dos Santos) — confirmar"
   },
@@ -1849,7 +1865,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 1,
     "notas": "Ana Rita Santos Sodré · filha(o) de Valdivino × Alzira Santos Sodré"
   },
@@ -1866,7 +1882,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 2,
     "notas": "Ana Maria Santos Sodré · filha(o) de Valdivino × Alzira Santos Sodré"
   },
@@ -1883,7 +1899,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 3,
     "notas": "Ana Quitéria · filha(o) de Valdivino × Alzira Santos Sodré · NOTA: 'Ana Quitéria' / 'Ana Angélica' podem ser nomes de batismo + apelido (verificar certidão)."
   },
@@ -1900,7 +1916,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 4,
     "notas": "Ana Angélica · filha(o) de Valdivino × Alzira Santos Sodré · NOTA: 'Ana Quitéria' / 'Ana Angélica' podem ser nomes de batismo + apelido (verificar certidão)."
   },
@@ -1917,7 +1933,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 5,
     "notas": "Valvir · filha(o) de Valdivino × Alzira Santos Sodré · 'Valvir' pode ser hipocorístico masculino ou feminino (padrão familiar)."
   },
@@ -1934,7 +1950,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 6,
     "notas": "Valmir · filha(o) de Valdivino × Alzira Santos Sodré · ✝ falecido(a)"
   },
@@ -1951,7 +1967,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 7,
     "notas": "João Carlos · filha(o) de Valdivino × Alzira Santos Sodré"
   },
@@ -1968,7 +1984,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 8,
     "notas": "Wanderley · filha(o) de Valdivino × Alzira Santos Sodré · ✝ falecido(a)"
   },
@@ -1985,7 +2001,7 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jun 2026)",
     "data_registro": "2026-06-26",
     "confiabilidade": "provável",
-    "geracao": 4,
+    "geracao": 5,
     "ordem_filho": 9,
     "notas": "Rosana · filha(o) de Valdivino × Alzira Santos Sodré"
   },
@@ -2416,7 +2432,7 @@
     "ordem_filho": 2
   },
   {
-    "id": "c10",
+    "id": "a167",
     "nome_completo": "Antônio Matheus Sodré",
     "nascimento": null,
     "falecimento": null,
@@ -2430,7 +2446,7 @@
     "ordem_filho": 1
   },
   {
-    "id": "c11",
+    "id": "a168",
     "nome_completo": "Camille Sodré",
     "nascimento": null,
     "falecimento": null,
@@ -2454,7 +2470,8 @@
     "conjuge": null,
     "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
     "confiabilidade": "confirmada",
-    "geracao": 5
+    "geracao": 5,
+    "id": "a174"
   },
   {
     "nome_completo": "Melissa Nunes Sodré",
@@ -2467,7 +2484,8 @@
     "conjuge": null,
     "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
     "confiabilidade": "confirmada",
-    "geracao": 5
+    "geracao": 5,
+    "id": "a175"
   },
   {
     "id": "a151",
@@ -2475,7 +2493,7 @@
     "nascimento": null,
     "falecimento": null,
     "pais": null,
-    "conjuge": "Epifânio",
+    "conjuge": "Epifânio Henrique Sacramento",
     "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
     "confiabilidade": "confirmada",
     "geracao": 2,
@@ -2594,5 +2612,107 @@
     "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
     "confiabilidade": "confirmada",
     "geracao": 3
+  },
+  {
+    "id": "a160",
+    "nome_completo": "Maria Francisca Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F",
+    "notas": "Tataravó informada de Bianca de Jesus Sodré; mãe de Oscar Sodré."
+  },
+  {
+    "id": "a161",
+    "nome_completo": "Oscar Sodré",
+    "nascimento": "1881",
+    "falecimento": "09/06/1946, São Gonçalo/RJ",
+    "pais": [
+      "Maria Francisca Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026) · FamilySearch, Brasil, Rio de Janeiro, Registro Civil, 1804–2013 (ARK 79GM-ZVPZ)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Tataravô informado de Bianca de Jesus Sodré; filho de Maria Francisca Sodré; pai de Raimundo Guilherme Sodré e de outro filho também chamado Oscar. Registro FamilySearch: nascido em 1881; óbito em 09/06/1946, São Gonçalo/RJ. Registro de nascimento de 22/07/1906 em São Gonçalo também lista Oscar Sodré e Maria dos Anjos Garcia como pais de uma pessoa identificada apenas como “dos Anjos Sodré”; vínculo desse registro aos demais filhos ainda requer confirmação."
+  },
+  {
+    "id": "a162",
+    "nome_completo": "Maria Luiza de Jesus Sodré",
+    "nascimento": "20/04/1952",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Raimundo Guilherme Sodré",
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F",
+    "notas": "Avó informada de Bianca de Jesus Sodré; mãe de Solange de Jesus Sodré. Casada com Raimundo Guilherme Sodré. Data de nascimento informada; filiação ainda não identificada."
+  },
+  {
+    "id": "a163",
+    "nome_completo": "Raimundo Guilherme Sodré",
+    "nascimento": "15/06/1944",
+    "falecimento": null,
+    "pais": [
+      "Oscar Sodré"
+    ],
+    "conjuge": "Maria Luiza de Jesus Sodré",
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M",
+    "notas": "Avô informado de Bianca de Jesus Sodré; filho de Oscar Sodré (1881–1946) e irmão de outro Oscar Sodré. Pai de Solange de Jesus Sodré. Data de nascimento informada; mãe ainda não identificada."
+  },
+  {
+    "id": "a164",
+    "nome_completo": "Solange de Jesus Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "Raimundo Guilherme Sodré",
+      "Maria Luiza de Jesus Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F",
+    "notas": "Mãe informada de Bianca de Jesus Sodré; filha de Raimundo Guilherme Sodré e Maria Luiza de Jesus Sodré."
+  },
+  {
+    "id": "a165",
+    "nome_completo": "Bianca de Jesus Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "Solange de Jesus Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 4,
+    "genero": "F",
+    "notas": "Filha de Solange de Jesus Sodré; outro genitor ainda não identificado."
+  },
+  {
+    "id": "a166",
+    "nome_completo": "Oscar Sodré (filho)",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "Oscar Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, jul 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M",
+    "notas": "Irmão de Raimundo Guilherme Sodré e filho de Oscar Sodré (1881–1946). “(filho)” é qualificador editorial para distingui-lo do pai; nome civil completo e mãe ainda não identificados."
   }
 ]

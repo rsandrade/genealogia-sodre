@@ -47,6 +47,21 @@ Pesquisa genealógica da família Gramilo Sodré, radicada em Aiquara e região 
 
 ---
 
+## Ramo de Bianca de Jesus Sodré (memória oral, jul/2026)
+
+Ramo registrado como **confirmado por informação oral**, ainda sem conexão documental com os demais ramos Sodré catalogados:
+
+1. **Maria Francisca Sodré** — tataravó informada de Bianca
+2. **Oscar Sodré** (n. 1881; f. 09/06/1946, São Gonçalo/RJ) — filho de Maria Francisca; tataravô informado de Bianca; registro FamilySearch: ARK 79GM-ZVPZ
+3. **Raimundo Guilherme Sodré** (n. 15/06/1944) — filho de Oscar; irmão de outro Oscar Sodré
+4. **Maria Luiza de Jesus Sodré** (n. 20/04/1952) + **Raimundo Guilherme Sodré** — avós informados de Bianca
+5. **Solange de Jesus Sodré** — filha de Maria Luiza e Raimundo; mãe de Bianca
+6. **Bianca de Jesus Sodré** — filha de Solange
+
+Pendências documentais: identificar a mãe de Raimundo e de Oscar (filho), a filiação de Maria Luiza, o outro genitor de Bianca e o elo desse ramo com os demais Sodré.
+
+---
+
 ## Fontes e próximos passos
 
 Ver detalhes completos em:

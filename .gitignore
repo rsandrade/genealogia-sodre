@@ -76,3 +76,4 @@ data/fs_gap_search_results.json
 node_modules/
 package-lock.json
 package.json
+*.bak.*

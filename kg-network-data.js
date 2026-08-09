@@ -1604,6 +1604,83 @@ const NODES_DATA = [
       "note": "Filho(a) de elisa",
       "spouse": null
     }
+  },
+  {
+    "data": {
+      "id": "maria_francisca_sodre",
+      "label": "Maria Francisca Sodré",
+      "dates": "",
+      "category": "confirmed",
+      "generation": 0,
+      "note": "Tataravó informada de Bianca de Jesus Sodré · fonte: memória oral (Ricardo Sodré Andrade, jul 2026)",
+      "spouse": null
+    }
+  },
+  {
+    "data": {
+      "id": "oscar_sodre",
+      "label": "Oscar Sodré",
+      "dates": "1881–1946",
+      "category": "confirmed",
+      "generation": 1,
+      "note": "Tataravô informado de Bianca de Jesus Sodré · filho de Maria Francisca Sodré · pai de Raimundo Guilherme Sodré e de outro filho também chamado Oscar · óbito em 09/06/1946, São Gonçalo/RJ · FamilySearch ARK 79GM-ZVPZ",
+      "spouse": null
+    }
+  },
+  {
+    "data": {
+      "id": "maria_luiza_jesus_sodre",
+      "label": "Maria Luiza de Jesus Sodré",
+      "dates": "20/04/1952",
+      "category": "confirmed",
+      "generation": 2,
+      "note": "Avó informada de Bianca de Jesus Sodré · mãe de Solange de Jesus Sodré · filiação ainda não identificada",
+      "spouse": "raimundo_guilherme_sodre"
+    }
+  },
+  {
+    "data": {
+      "id": "raimundo_guilherme_sodre",
+      "label": "Raimundo Guilherme Sodré",
+      "dates": "15/06/1944",
+      "category": "confirmed",
+      "generation": 2,
+      "note": "Avô informado de Bianca de Jesus Sodré · filho de Oscar Sodré (1881–1946) · irmão de outro Oscar Sodré · pai de Solange de Jesus Sodré",
+      "spouse": "maria_luiza_jesus_sodre"
+    }
+  },
+  {
+    "data": {
+      "id": "oscar_sodre_filho",
+      "label": "Oscar Sodré (filho)",
+      "dates": "",
+      "category": "confirmed",
+      "generation": 2,
+      "note": "Filho de Oscar Sodré (1881–1946) e irmão de Raimundo Guilherme Sodré · “(filho)” é qualificador editorial; nome civil completo ainda precisa confirmação",
+      "spouse": null
+    }
+  },
+  {
+    "data": {
+      "id": "solange_jesus_sodre",
+      "label": "Solange de Jesus Sodré",
+      "dates": "",
+      "category": "confirmed",
+      "generation": 3,
+      "note": "Mãe informada de Bianca de Jesus Sodré · filha de Raimundo Guilherme Sodré e Maria Luiza de Jesus Sodré",
+      "spouse": null
+    }
+  },
+  {
+    "data": {
+      "id": "bianca_jesus_sodre",
+      "label": "Bianca de Jesus Sodré",
+      "dates": "",
+      "category": "confirmed",
+      "generation": 4,
+      "note": "Filha de Solange de Jesus Sodré; outro genitor ainda não identificado",
+      "spouse": null
+    }
   }
 ];
 
@@ -2948,6 +3025,69 @@ const EDGES_DATA = [
       "target": "gerosina_santos",
       "type": "irma_de",
       "label": "irmã"
+    }
+  },
+  {
+    "data": {
+      "id": "e_maria_francisca_oscar",
+      "source": "maria_francisca_sodre",
+      "target": "oscar_sodre",
+      "type": "filho_de",
+      "label": ""
+    }
+  },
+  {
+    "data": {
+      "id": "e_oscar_raimundo",
+      "source": "oscar_sodre",
+      "target": "raimundo_guilherme_sodre",
+      "type": "filho_de",
+      "label": ""
+    }
+  },
+  {
+    "data": {
+      "id": "e_oscar_oscar_filho",
+      "source": "oscar_sodre",
+      "target": "oscar_sodre_filho",
+      "type": "filho_de",
+      "label": ""
+    }
+  },
+  {
+    "data": {
+      "id": "e_maria_luiza_raimundo",
+      "source": "maria_luiza_jesus_sodre",
+      "target": "raimundo_guilherme_sodre",
+      "type": "casou_com",
+      "label": "∞"
+    }
+  },
+  {
+    "data": {
+      "id": "e_maria_luiza_solange",
+      "source": "maria_luiza_jesus_sodre",
+      "target": "solange_jesus_sodre",
+      "type": "filho_de",
+      "label": ""
+    }
+  },
+  {
+    "data": {
+      "id": "e_raimundo_solange",
+      "source": "raimundo_guilherme_sodre",
+      "target": "solange_jesus_sodre",
+      "type": "filho_de",
+      "label": ""
+    }
+  },
+  {
+    "data": {
+      "id": "e_solange_bianca",
+      "source": "solange_jesus_sodre",
+      "target": "bianca_jesus_sodre",
+      "type": "filho_de",
+      "label": ""
     }
   }
 ];
