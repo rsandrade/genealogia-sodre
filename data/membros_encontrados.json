@@ -2714,5 +2714,33 @@
     "geracao": 2,
     "genero": "M",
     "notas": "Irmão de Raimundo Guilherme Sodré e filho de Oscar Sodré (1881–1946). “(filho)” é qualificador editorial para distingui-lo do pai; nome civil completo e mãe ainda não identificados."
+  },
+  {
+    "id": "a176",
+    "nome_completo": "Valdelício Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, dez 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M",
+    "notas": "Pai de Edilson Sodré. Filiação não informada; ligação com os demais ramos Sodré ainda não identificada."
+  },
+  {
+    "id": "a177",
+    "nome_completo": "Edilson Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "Valdelício Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Memória oral (Ricardo Sodré Andrade, dez 2026)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Natural de Ibitupã/BA (distrito de Ibicuí); reside em Camaçari/BA. Filho de Valdelício Sodré; mãe e data de nascimento não informadas."
   }
 ]

@@ -1,8 +1,8 @@
 // Auto-generated from data/membros_encontrados.json
-// Total: 221 entries, mainId: virtual_root
+// Total: 229 entries, mainId: virtual_root
 const F3_DATA = [
 {
-    "id": "auto_9",
+    "id": "auto_8",
     "data": {
         "first name": "Adelia",
         "last name": "Maria Sódre",
@@ -31,12 +31,36 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_22",
-            "auto_23"
+            "auto_20",
+            "auto_21"
         ],
         "children": [
             "fs9",
             "fs16"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
+    "id": "a170",
+    "data": {
+        "first name": "Florença",
+        "last name": "Reis Andrade",
+        "gender": "M",
+        "nome completo": "Florença Reis Andrade",
+        "confiabilidade": "confirmada",
+        "notas": "2ª esposa de Marcos Freire de Andrade"
+    },
+    "rels": {
+        "spouses": [
+            "a169"
+        ],
+        "children": [
+            "a171",
+            "a172",
+            "a173"
         ],
         "parents": [
             "virtual_1000"
@@ -72,6 +96,31 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a169",
+    "data": {
+        "first name": "Marcos",
+        "last name": "Freire de Andrade",
+        "gender": "M",
+        "nome completo": "Marcos Freire de Andrade",
+        "confiabilidade": "confirmada",
+        "notas": "2 casamentos"
+    },
+    "rels": {
+        "spouses": [
+            "a150",
+            "a170"
+        ],
+        "children": [
+            "a171",
+            "a172",
+            "a173"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
     "id": "gp2",
     "data": {
         "first name": "Rita",
@@ -100,7 +149,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_23",
+    "id": "auto_21",
     "data": {
         "first name": "Adelia",
         "last name": "Maria Sódre (?)",
@@ -118,7 +167,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_7",
+    "id": "auto_6",
     "data": {
         "first name": "Adelina",
         "last name": "Maria de Jesus",
@@ -136,7 +185,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_16",
+    "id": "auto_15",
     "data": {
         "first name": "Alfredo",
         "last name": "",
@@ -167,7 +216,8 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_17"
+            "auto_16",
+            "a169"
         ],
         "parents": [
             "virtual_1001"
@@ -175,7 +225,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_22",
+    "id": "auto_20",
     "data": {
         "first name": "Bastilla",
         "last name": "Maria de Jesus",
@@ -196,7 +246,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_13",
+    "id": "auto_12",
     "data": {
         "first name": "Carolina",
         "last name": "Maria Sodré",
@@ -214,7 +264,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_27",
+    "id": "auto_25",
     "data": {
         "first name": "Christino",
         "last name": "José de Almeida",
@@ -243,7 +293,7 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_13"
+            "auto_12"
         ],
         "parents": [
             "virtual_1001"
@@ -267,24 +317,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_29",
-    "data": {
-        "first name": "Epifânio",
-        "last name": "",
-        "gender": "M",
-        "nome completo": "Epifânio",
-        "confiabilidade": "hipotética"
-    },
-    "rels": {
-        "spouses": [
-            "a151"
-        ],
-        "parents": [
-            "virtual_1001"
-        ]
-    }
-},
-{
     "id": "fs1",
     "data": {
         "first name": "Esmeraldo",
@@ -297,7 +329,7 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_6"
+            "auto_5"
         ],
         "children": [
             "fs2",
@@ -311,7 +343,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_6",
+    "id": "auto_5",
     "data": {
         "first name": "Florinda",
         "last name": "de Andrade",
@@ -367,7 +399,7 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_14"
+            "auto_13"
         ],
         "children": [
             "fs14"
@@ -389,7 +421,7 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_7"
+            "auto_6"
         ],
         "parents": [
             "virtual_1001"
@@ -413,7 +445,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_28",
+    "id": "auto_26",
     "data": {
         "first name": "Jacula",
         "last name": "Conceição de Almeida",
@@ -491,55 +523,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_5",
-    "data": {
-        "first name": "José",
-        "last name": "Gramilo Sodré",
-        "gender": "M",
-        "nome completo": "José Gramilo Sodré",
-        "confiabilidade": "hipotética"
-    },
-    "rels": {
-        "children": [
-            "z1",
-            "z2",
-            "z3",
-            "z4",
-            "z5",
-            "z6",
-            "z7",
-            "z8",
-            "z9",
-            "z10",
-            "z11",
-            "6"
-        ],
-        "parents": [
-            "virtual_1001"
-        ]
-    }
-},
-{
-    "id": "auto_18",
-    "data": {
-        "first name": "José",
-        "last name": "Gramilo Sodré (\"Zeca\")",
-        "gender": "M",
-        "nome completo": "José Gramilo Sodré (\"Zeca\")",
-        "confiabilidade": "hipotética"
-    },
-    "rels": {
-        "children": [
-            "a107",
-            "a108",
-            "a109"
-        ],
-        "parents": [
-            "virtual_1001"
-        ]
-    }
-},
-{
     "id": "fs6",
     "data": {
         "first name": "José",
@@ -588,15 +571,15 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs15",
-            "auto_9"
+            "auto_8"
         ],
         "spouses": [
-            "auto_10"
+            "auto_9"
         ]
     }
 },
 {
-    "id": "auto_26",
+    "id": "auto_24",
     "data": {
         "first name": "Macula",
         "last name": "Conceição de Almeida",
@@ -610,6 +593,26 @@ const F3_DATA = [
         ],
         "parents": [
             "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a173",
+    "data": {
+        "first name": "Magnaldo",
+        "last name": "Reis Andrade",
+        "gender": "M",
+        "nome completo": "Magnaldo Reis Andrade",
+        "confiabilidade": "confirmada",
+        "notas": "Filho do 2º casamento de Marcos. 1ª esposa: Veralúcia Sodré (n. 30/09/1955)"
+    },
+    "rels": {
+        "parents": [
+            "a169",
+            "a170"
+        ],
+        "spouses": [
+            "auto_17"
         ]
     }
 },
@@ -650,7 +653,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_11",
+    "id": "auto_10",
     "data": {
         "first name": "Manoel",
         "last name": "Caetano Sodré",
@@ -669,7 +672,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_20",
+    "id": "auto_18",
     "data": {
         "first name": "Manuel",
         "last name": "Ribeiro Sodré",
@@ -687,7 +690,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_17",
+    "id": "auto_16",
     "data": {
         "first name": "Marcos",
         "last name": "Freire de Andrade (1ª esposa)",
@@ -698,34 +701,6 @@ const F3_DATA = [
     "rels": {
         "spouses": [
             "a150"
-        ],
-        "parents": [
-            "virtual_1001"
-        ]
-    }
-},
-{
-    "id": "a151",
-    "data": {
-        "first name": "Maria",
-        "last name": "Celestina Santos",
-        "gender": "F",
-        "nome completo": "Maria Celestina Santos",
-        "confiabilidade": "confirmada",
-        "notas": "Irmã de Maria Aleluia dos Santos, Alice dos Santos e Gerosina Cleuza Santos. Casou com Epifânio Henrique Sacramento. 6 filhos: Jaci Gonzaga, Joselita, Carlita, Gedeon, Jandira e Gildasio Henrique Sacramento."
-    },
-    "rels": {
-        "spouses": [
-            "auto_29",
-            "a152"
-        ],
-        "children": [
-            "a153",
-            "a155",
-            "a156",
-            "a157",
-            "a158",
-            "a159"
         ],
         "parents": [
             "virtual_1001"
@@ -752,7 +727,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_8",
+    "id": "auto_7",
     "data": {
         "first name": "Maria",
         "last name": "Lucinda de Jesus",
@@ -770,7 +745,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_10",
+    "id": "auto_9",
     "data": {
         "first name": "Maria",
         "last name": "Magdalena Lopes",
@@ -788,7 +763,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_12",
+    "id": "auto_11",
     "data": {
         "first name": "Maria",
         "last name": "Paulina de Jesus",
@@ -818,7 +793,7 @@ const F3_DATA = [
     },
     "rels": {
         "spouses": [
-            "auto_24"
+            "auto_22"
         ],
         "children": [
             "fs17"
@@ -847,7 +822,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_21",
+    "id": "auto_19",
     "data": {
         "first name": "Mariana",
         "last name": "Rosa de Jesus",
@@ -865,7 +840,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_14",
+    "id": "auto_13",
     "data": {
         "first name": "Olympia",
         "last name": "Flavia de Miranda Sodré",
@@ -902,7 +877,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_25",
+    "id": "auto_23",
     "data": {
         "first name": "Ricardo",
         "last name": "José de Almeida",
@@ -920,7 +895,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_24",
+    "id": "auto_22",
     "data": {
         "first name": "Sofísio",
         "last name": "Moreira de Freitas (falecido)",
@@ -941,7 +916,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_15",
+    "id": "auto_14",
     "data": {
         "first name": "Souza",
         "last name": "",
@@ -1012,17 +987,36 @@ const F3_DATA = [
     }
 },
 {
-    "id": "auto_19",
+    "id": "a176",
     "data": {
-        "first name": "Valdeci",
-        "last name": "(Sísio)",
+        "first name": "Valdelício",
+        "last name": "Sodré",
         "gender": "M",
-        "nome completo": "Valdeci (Sísio)",
-        "confiabilidade": "hipotética"
+        "nome completo": "Valdelício Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Pai de Edilson Sodré. Filiação não informada; ligação com os demais ramos Sodré ainda não identificada."
     },
     "rels": {
         "children": [
-            "a124"
+            "a177"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "auto_17",
+    "data": {
+        "first name": "Veralúcia",
+        "last name": "Sodré (1ª esposa)",
+        "gender": "M",
+        "nome completo": "Veralúcia Sodré (1ª esposa)",
+        "confiabilidade": "hipotética"
+    },
+    "rels": {
+        "spouses": [
+            "a173"
         ],
         "parents": [
             "virtual_1001"
@@ -1046,22 +1040,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "a124",
-    "data": {
-        "first name": "Alfredo",
-        "last name": "Neto",
-        "gender": "M",
-        "nome completo": "Alfredo Neto",
-        "confiabilidade": "confirmada",
-        "notas": "Filho de Valdeci (Sísio) · neto de Elisa Gramilo Sodré × Alfredo Fernandes"
-    },
-    "rels": {
-        "parents": [
-            "auto_19"
-        ]
-    }
-},
-{
     "id": "a114",
     "data": {
         "first name": "Anizio",
@@ -1073,7 +1051,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs1",
-            "auto_6"
+            "auto_5"
         ]
     }
 },
@@ -1113,8 +1091,8 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_11",
-            "auto_12"
+            "auto_10",
+            "auto_11"
         ],
         "spouses": [
             "fs21"
@@ -1168,21 +1146,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "a107",
-    "data": {
-        "first name": "Cleide",
-        "last name": "",
-        "gender": "M",
-        "nome completo": "Cleide",
-        "confiabilidade": "confirmada"
-    },
-    "rels": {
-        "parents": [
-            "auto_18"
-        ]
-    }
-},
-{
     "id": "a116",
     "data": {
         "first name": "Edgard",
@@ -1195,6 +1158,22 @@ const F3_DATA = [
         "parents": [
             "h1",
             "auto_1"
+        ]
+    }
+},
+{
+    "id": "a177",
+    "data": {
+        "first name": "Edilson",
+        "last name": "Sodré",
+        "gender": "M",
+        "nome completo": "Edilson Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Natural de Ibitupã/BA (distrito de Ibicuí); reside em Camaçari/BA. Filho de Valdelício Sodré; mãe e data de nascimento não informadas."
+    },
+    "rels": {
+        "parents": [
+            "a176"
         ]
     }
 },
@@ -1268,8 +1247,8 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_20",
-            "auto_21"
+            "auto_18",
+            "auto_19"
         ],
         "spouses": [
             "i1"
@@ -1337,7 +1316,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs15",
-            "auto_22"
+            "auto_20"
         ],
         "spouses": [
             "fs17"
@@ -1356,7 +1335,7 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_24",
+            "auto_22",
             "fs18"
         ],
         "spouses": [
@@ -1376,7 +1355,7 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_8"
+            "auto_7"
         ]
     }
 },
@@ -1434,54 +1413,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "a108",
-    "data": {
-        "first name": "Ione",
-        "last name": "Rosa Sudré",
-        "gender": "M",
-        "nome completo": "Ione Rosa Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário · ✝ falecida"
-    },
-    "rels": {
-        "parents": [
-            "auto_18"
-        ]
-    }
-},
-{
-    "id": "z7",
-    "data": {
-        "first name": "Jacyara",
-        "last name": "Sudré",
-        "gender": "M",
-        "nome completo": "Jacyara Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z5",
-    "data": {
-        "first name": "Jailson",
-        "last name": "Sudré",
-        "gender": "M",
-        "nome completo": "Jailson Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
     "id": "fs14",
     "data": {
         "first name": "Jesuina",
@@ -1495,102 +1426,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs13",
-            "auto_14"
-        ]
-    }
-},
-{
-    "id": "z4",
-    "data": {
-        "first name": "Jorge",
-        "last name": "Luiz Sudré",
-        "gender": "M",
-        "nome completo": "Jorge Luiz Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z2",
-    "data": {
-        "first name": "Joselita",
-        "last name": "Sudré Santos",
-        "gender": "M",
-        "nome completo": "Joselita Sudré Santos",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z11",
-    "data": {
-        "first name": "Joselito",
-        "last name": "Gramilo Sodré",
-        "gender": "M",
-        "nome completo": "Joselito Gramilo Sodré",
-        "confiabilidade": "confirmada"
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z1",
-    "data": {
-        "first name": "Josenilda",
-        "last name": "Sudré Bispo",
-        "gender": "M",
-        "nome completo": "Josenilda Sudré Bispo",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z3",
-    "data": {
-        "first name": "José",
-        "last name": "Carlos Sudré",
-        "gender": "M",
-        "nome completo": "José Carlos Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "6",
-    "data": {
-        "first name": "José",
-        "last name": "Gramilo Sodré Filho",
-        "gender": "M",
-        "nome completo": "José Gramilo Sodré Filho",
-        "confiabilidade": "confirmada",
-        "notas": "CNPJ ativo em Manoel Vitorino/BA."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
+            "auto_13"
         ]
     }
 },
@@ -1610,54 +1446,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "z6",
-    "data": {
-        "first name": "João",
-        "last name": "Sudré",
-        "gender": "M",
-        "nome completo": "João Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z9",
-    "data": {
-        "first name": "Juscileide",
-        "last name": "Sudré",
-        "gender": "M",
-        "nome completo": "Juscileide Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
-    "id": "z8",
-    "data": {
-        "first name": "Jânio",
-        "last name": "Sudré",
-        "gender": "M",
-        "nome completo": "Jânio Sudré",
-        "confiabilidade": "confirmada",
-        "notas": "Sudré = erro cartorário."
-    },
-    "rels": {
-        "parents": [
-            "auto_5"
-        ]
-    }
-},
-{
     "id": "fs11",
     "data": {
         "first name": "Luciana",
@@ -1669,8 +1457,8 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_11",
-            "auto_12"
+            "auto_10",
+            "auto_11"
         ],
         "spouses": [
             "fs20"
@@ -1690,21 +1478,6 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs1",
-            "auto_6"
-        ]
-    }
-},
-{
-    "id": "z10",
-    "data": {
-        "first name": "Manoelito",
-        "last name": "Gramilo Sodré",
-        "gender": "M",
-        "nome completo": "Manoelito Gramilo Sodré",
-        "confiabilidade": "confirmada"
-    },
-    "rels": {
-        "parents": [
             "auto_5"
         ]
     }
@@ -1725,6 +1498,33 @@ const F3_DATA = [
         ],
         "children": [
             "4"
+        ],
+        "parents": [
+            "virtual_1002"
+        ]
+    }
+},
+{
+    "id": "a151",
+    "data": {
+        "first name": "Maria",
+        "last name": "Celestina Santos",
+        "gender": "F",
+        "nome completo": "Maria Celestina Santos",
+        "confiabilidade": "confirmada",
+        "notas": "Irmã de Maria Aleluia dos Santos, Alice dos Santos e Gerosina Cleuza Santos. Casou com Epifânio Henrique Sacramento. 6 filhos: Jaci Gonzaga, Joselita, Carlita, Gedeon, Jandira e Gildasio Henrique Sacramento."
+    },
+    "rels": {
+        "spouses": [
+            "a152"
+        ],
+        "children": [
+            "a153",
+            "a155",
+            "a156",
+            "a157",
+            "a158",
+            "a159"
         ],
         "parents": [
             "virtual_1002"
@@ -1755,21 +1555,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "a109",
-    "data": {
-        "first name": "Maria",
-        "last name": "Rita",
-        "gender": "F",
-        "nome completo": "Maria Rita",
-        "confiabilidade": "confirmada"
-    },
-    "rels": {
-        "parents": [
-            "auto_18"
-        ]
-    }
-},
-{
     "id": "fs4",
     "data": {
         "first name": "Maria",
@@ -1782,7 +1567,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs1",
-            "auto_6"
+            "auto_5"
         ]
     }
 },
@@ -1799,7 +1584,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "fs1",
-            "auto_6"
+            "auto_5"
         ]
     }
 },
@@ -1836,8 +1621,8 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_25",
-            "auto_26"
+            "auto_23",
+            "auto_24"
         ],
         "spouses": [
             "fs11"
@@ -1856,8 +1641,8 @@ const F3_DATA = [
     },
     "rels": {
         "parents": [
-            "auto_27",
-            "auto_28"
+            "auto_25",
+            "auto_26"
         ],
         "spouses": [
             "a115"
@@ -1955,6 +1740,8 @@ const F3_DATA = [
             "c7",
             "c8",
             "c9",
+            "c10",
+            "c11",
             "c12"
         ]
     }
@@ -2086,6 +1873,8 @@ const F3_DATA = [
             "c7",
             "c8",
             "c9",
+            "c10",
+            "c11",
             "c12"
         ]
     }
@@ -2153,6 +1942,23 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a172",
+    "data": {
+        "first name": "Iêda",
+        "last name": "Reis Andrade",
+        "gender": "M",
+        "nome completo": "Iêda Reis Andrade",
+        "confiabilidade": "provável",
+        "notas": "Filha do 2º casamento de Marcos"
+    },
+    "rels": {
+        "parents": [
+            "a169",
+            "a170"
+        ]
+    }
+},
+{
     "id": "a155",
     "data": {
         "first name": "Jaci",
@@ -2206,9 +2012,9 @@ const F3_DATA = [
     "id": "f7",
     "data": {
         "first name": "José",
-        "last name": "Gramilo Sudré (\"Zeca\")",
+        "last name": "Gramilo Sodré",
         "gender": "M",
-        "nome completo": "José Gramilo Sudré (\"Zeca\")",
+        "nome completo": "José Gramilo Sodré",
         "confiabilidade": "confirmada",
         "notas": "Apelido: Zeca · Sudré = erro cartorário · lista de filhos pendente de reconciliação"
     },
@@ -2216,6 +2022,40 @@ const F3_DATA = [
         "parents": [
             "gp1",
             "gp2"
+        ],
+        "children": [
+            "z1",
+            "z2",
+            "z3",
+            "z4",
+            "z5",
+            "z6",
+            "z7",
+            "z8",
+            "z9",
+            "z10",
+            "z11",
+            "6",
+            "a107",
+            "a108",
+            "a109"
+        ]
+    }
+},
+{
+    "id": "a171",
+    "data": {
+        "first name": "Magno",
+        "last name": "Reis Andrade",
+        "gender": "M",
+        "nome completo": "Magno Reis Andrade",
+        "confiabilidade": "provável",
+        "notas": "Filho do 2º casamento de Marcos"
+    },
+    "rels": {
+        "parents": [
+            "a169",
+            "a170"
         ]
     }
 },
@@ -2583,6 +2423,21 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a107",
+    "data": {
+        "first name": "Cleide",
+        "last name": "",
+        "gender": "M",
+        "nome completo": "Cleide",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
     "id": "b4",
     "data": {
         "first name": "Cláudio",
@@ -2632,6 +2487,23 @@ const F3_DATA = [
     }
 },
 {
+    "id": "c11",
+    "data": {
+        "first name": "Cristina",
+        "last name": "Margarete Gramilo Sodré",
+        "gender": "M",
+        "nome completo": "Cristina Margarete Gramilo Sodré",
+        "birthday": "1969",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "3",
+            "4"
+        ]
+    }
+},
+{
     "id": "c7",
     "data": {
         "first name": "Djalma",
@@ -2647,7 +2519,7 @@ const F3_DATA = [
             "4"
         ],
         "children": [
-            "c11"
+            "a168"
         ]
     }
 },
@@ -2697,7 +2569,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "f9",
-            "auto_16"
+            "auto_15"
         ],
         "children": [
             "a125"
@@ -2809,6 +2681,181 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a108",
+    "data": {
+        "first name": "Ione",
+        "last name": "Rosa Sudré",
+        "gender": "M",
+        "nome completo": "Ione Rosa Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário · ✝ falecida"
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z7",
+    "data": {
+        "first name": "Jacyara",
+        "last name": "Sudré",
+        "gender": "M",
+        "nome completo": "Jacyara Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z5",
+    "data": {
+        "first name": "Jailson",
+        "last name": "Sudré",
+        "gender": "M",
+        "nome completo": "Jailson Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z4",
+    "data": {
+        "first name": "Jorge",
+        "last name": "Luiz Sudré",
+        "gender": "M",
+        "nome completo": "Jorge Luiz Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z2",
+    "data": {
+        "first name": "Joselita",
+        "last name": "Sudré Santos",
+        "gender": "M",
+        "nome completo": "Joselita Sudré Santos",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z11",
+    "data": {
+        "first name": "Joselito",
+        "last name": "Gramilo Sodré",
+        "gender": "M",
+        "nome completo": "Joselito Gramilo Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z1",
+    "data": {
+        "first name": "Josenilda",
+        "last name": "Sudré Bispo",
+        "gender": "M",
+        "nome completo": "Josenilda Sudré Bispo",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z3",
+    "data": {
+        "first name": "José",
+        "last name": "Carlos Sudré",
+        "gender": "M",
+        "nome completo": "José Carlos Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "6",
+    "data": {
+        "first name": "José",
+        "last name": "Gramilo Sodré Filho",
+        "gender": "M",
+        "nome completo": "José Gramilo Sodré Filho",
+        "confiabilidade": "confirmada",
+        "notas": "CNPJ ativo em Manoel Vitorino/BA."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z6",
+    "data": {
+        "first name": "João",
+        "last name": "Sudré",
+        "gender": "M",
+        "nome completo": "João Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "z9",
+    "data": {
+        "first name": "Juscileide",
+        "last name": "Sudré",
+        "gender": "M",
+        "nome completo": "Juscileide Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
     "id": "a105",
     "data": {
         "first name": "Juvenil",
@@ -2821,6 +2868,44 @@ const F3_DATA = [
         "parents": [
             "f8c",
             "f8"
+        ]
+    }
+},
+{
+    "id": "z8",
+    "data": {
+        "first name": "Jânio",
+        "last name": "Sudré",
+        "gender": "M",
+        "nome completo": "Jânio Sudré",
+        "confiabilidade": "confirmada",
+        "notas": "Sudré = erro cartorário."
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
+    "id": "c10",
+    "data": {
+        "first name": "Júlio",
+        "last name": "César Gramilo Sodré",
+        "gender": "M",
+        "nome completo": "Júlio César Gramilo Sodré",
+        "birthday": "1968",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "3",
+            "4"
+        ],
+        "children": [
+            "a147",
+            "a174",
+            "a175"
         ]
     }
 },
@@ -2934,6 +3019,21 @@ const F3_DATA = [
     }
 },
 {
+    "id": "z10",
+    "data": {
+        "first name": "Manoelito",
+        "last name": "Gramilo Sodré",
+        "gender": "M",
+        "nome completo": "Manoelito Gramilo Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
     "id": "a93",
     "data": {
         "first name": "Marcelo",
@@ -2984,6 +3084,21 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a109",
+    "data": {
+        "first name": "Maria",
+        "last name": "Rita",
+        "gender": "F",
+        "nome completo": "Maria Rita",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "f7"
+        ]
+    }
+},
+{
     "id": "b8b",
     "data": {
         "first name": "Nilda",
@@ -2999,7 +3114,7 @@ const F3_DATA = [
             "f8"
         ],
         "spouses": [
-            "auto_15"
+            "auto_14"
         ]
     }
 },
@@ -3131,7 +3246,7 @@ const F3_DATA = [
             "4"
         ],
         "children": [
-            "c10"
+            "a167"
         ]
     }
 },
@@ -3237,7 +3352,10 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "f9",
-            "auto_16"
+            "auto_15"
+        ],
+        "children": [
+            "a124"
         ]
     }
 },
@@ -3310,7 +3428,7 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "f9",
-            "auto_16"
+            "auto_15"
         ]
     }
 },
@@ -3361,6 +3479,22 @@ const F3_DATA = [
         "parents": [
             "11",
             "i1"
+        ]
+    }
+},
+{
+    "id": "a124",
+    "data": {
+        "first name": "Alfredo",
+        "last name": "Neto",
+        "gender": "M",
+        "nome completo": "Alfredo Neto",
+        "confiabilidade": "confirmada",
+        "notas": "Filho de Valdeci (Sísio) · neto de Elisa Gramilo Sodré × Alfredo Fernandes"
+    },
+    "rels": {
+        "parents": [
+            "e2"
         ]
     }
 },
@@ -3479,7 +3613,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "c10",
+    "id": "a167",
     "data": {
         "first name": "Antônio",
         "last name": "Matheus Sodré",
@@ -3490,9 +3624,6 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "c9"
-        ],
-        "children": [
-            "a147"
         ]
     }
 },
@@ -3513,7 +3644,7 @@ const F3_DATA = [
     }
 },
 {
-    "id": "c11",
+    "id": "a168",
     "data": {
         "first name": "Camille",
         "last name": "Sodré",
@@ -3585,6 +3716,36 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "c6"
+        ]
+    }
+},
+{
+    "id": "a174",
+    "data": {
+        "first name": "Débora",
+        "last name": "Nunes Sodré",
+        "gender": "M",
+        "nome completo": "Débora Nunes Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "c10"
+        ]
+    }
+},
+{
+    "id": "a147",
+    "data": {
+        "first name": "Erick",
+        "last name": "Sodré",
+        "gender": "M",
+        "nome completo": "Erick Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "c10"
         ]
     }
 },
@@ -3788,6 +3949,21 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a175",
+    "data": {
+        "first name": "Melissa",
+        "last name": "Nunes Sodré",
+        "gender": "M",
+        "nome completo": "Melissa Nunes Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "c10"
+        ]
+    }
+},
+{
     "id": "a146",
     "data": {
         "first name": "Rafael",
@@ -3976,21 +4152,6 @@ const F3_DATA = [
     }
 },
 {
-    "id": "a147",
-    "data": {
-        "first name": "Erick",
-        "last name": "Sodré",
-        "gender": "M",
-        "nome completo": "Erick Sodré",
-        "confiabilidade": "confirmada"
-    },
-    "rels": {
-        "parents": [
-            "c10"
-        ]
-    }
-},
-{
     "id": "a121",
     "data": {
         "first name": "José",
@@ -4014,8 +4175,10 @@ const F3_DATA = [
         "children": [
             "gp1",
             "gp2",
+            "a169",
+            "a170",
             "fs15",
-            "auto_9"
+            "auto_8"
         ],
         "parents": [
             "virtual_root"
@@ -4050,8 +4213,8 @@ const F3_DATA = [
             "a150",
             "fs18",
             "fs19",
-            "a151",
             "a160",
+            "a176",
             "auto_1",
             "auto_2",
             "auto_3",
@@ -4059,7 +4222,7 @@ const F3_DATA = [
             "auto_5",
             "auto_6",
             "auto_7",
-            "auto_8",
+            "auto_9",
             "auto_10",
             "auto_11",
             "auto_12",
@@ -4076,10 +4239,7 @@ const F3_DATA = [
             "auto_23",
             "auto_24",
             "auto_25",
-            "auto_26",
-            "auto_27",
-            "auto_28",
-            "auto_29"
+            "auto_26"
         ],
         "parents": [
             "virtual_root"
@@ -4103,6 +4263,7 @@ const F3_DATA = [
             "carmelinda_sp",
             "carlos_alzira_pai",
             "euflozina_alzira_mae",
+            "a151",
             "a152",
             "a154",
             "a162"
