@@ -1,5 +1,5 @@
 // Auto-generated from data/membros_encontrados.json
-// Total: 229 entries, mainId: virtual_root
+// Total: 255 entries, mainId: virtual_root
 const F3_DATA = [
 {
     "id": "auto_8",
@@ -44,6 +44,27 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a188",
+    "data": {
+        "first name": "Antônio",
+        "last name": "Nunes Pinto de Miranda",
+        "gender": "M",
+        "nome completo": "Antônio Nunes Pinto de Miranda",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a187"
+        ],
+        "children": [
+            "a189"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
     "id": "a170",
     "data": {
         "first name": "Florença",
@@ -61,6 +82,28 @@ const F3_DATA = [
             "a171",
             "a172",
             "a173"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
+    "id": "a178",
+    "data": {
+        "first name": "José",
+        "last name": "Paulo de Azevedo Sodré (1º do nome)",
+        "gender": "M",
+        "nome completo": "José Paulo de Azevedo Sodré (1º do nome)",
+        "confiabilidade": "confirmada",
+        "notas": "Família Azevedo Sodré, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado. O qualificativo “1º do nome” é do site, para distinguir do filho e do neto homônimos."
+    },
+    "rels": {
+        "spouses": [
+            "a179"
+        ],
+        "children": [
+            "a180"
         ],
         "parents": [
             "virtual_1000"
@@ -114,6 +157,50 @@ const F3_DATA = [
             "a171",
             "a172",
             "a173"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
+    "id": "a179",
+    "data": {
+        "first name": "Maria",
+        "last name": "Clara Miguel Pereira (Mancala)",
+        "gender": "F",
+        "nome completo": "Maria Clara Miguel Pereira (Mancala)",
+        "confiabilidade": "confirmada",
+        "notas": "Apelido: Mancala. Filha de Miguel da Silva Pereira e Maria Clara de Carvalho Tolentino (dados do site)."
+    },
+    "rels": {
+        "spouses": [
+            "a178"
+        ],
+        "children": [
+            "a180"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
+    "id": "a187",
+    "data": {
+        "first name": "Maria",
+        "last name": "José Sodré",
+        "gender": "F",
+        "nome completo": "Maria José Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Família Sodré de Miranda, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado."
+    },
+    "rels": {
+        "spouses": [
+            "a188"
+        ],
+        "children": [
+            "a189"
         ],
         "parents": [
             "virtual_1000"
@@ -317,6 +404,33 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a189",
+    "data": {
+        "first name": "Dulce",
+        "last name": "Sodré de Miranda",
+        "gender": "F",
+        "nome completo": "Dulce Sodré de Miranda",
+        "birthday": "1902",
+        "confiabilidade": "confirmada",
+        "notas": "Casamento em 1924."
+    },
+    "rels": {
+        "parents": [
+            "a187",
+            "a188"
+        ],
+        "spouses": [
+            "a190"
+        ],
+        "children": [
+            "a191",
+            "a192",
+            "a195",
+            "a196"
+        ]
+    }
+},
+{
     "id": "fs1",
     "data": {
         "first name": "Esmeraldo",
@@ -336,6 +450,26 @@ const F3_DATA = [
             "fs3",
             "fs4",
             "a114"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a203",
+    "data": {
+        "first name": "Felippe",
+        "last name": "de San Tiago Dantas Barbosa Quental",
+        "gender": "M",
+        "nome completo": "Felippe de San Tiago Dantas Barbosa Quental",
+        "birthday": "1936",
+        "confiabilidade": "confirmada",
+        "notas": "Filho de João José Barbosa Quental (n. 06/01/1906, Rio de Janeiro/RJ; f. 02/1965) e Dulce Maria de San Tiago Dantas (n. 17/08/1914, Recife/PE; f. 27/03/1972, Rio de Janeiro/RJ). Outra cônjuge indicada no site: Maria Helena Rossi (n. 1939, Rio de Janeiro/RJ), com filhos Dulce Maria Rossi Quental (n. 1960, RJ) e Alexandre Rossi Quental (n. 1962, RJ)."
+    },
+    "rels": {
+        "spouses": [
+            "a202"
         ],
         "parents": [
             "virtual_1001"
@@ -422,6 +556,32 @@ const F3_DATA = [
     "rels": {
         "spouses": [
             "auto_6"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a190",
+    "data": {
+        "first name": "Hugo",
+        "last name": "Tapajós",
+        "gender": "M",
+        "nome completo": "Hugo Tapajós",
+        "birthday": "1901",
+        "confiabilidade": "confirmada",
+        "notas": "Filho de Manoel Pedro Monteiro Tapajós (Maneco, pseudônimo Leon Tupi; n. 29/04/1857, Manaus/AM; f. 24/05/1936, Rio de Janeiro/RJ) e Adolphina Augusta Guimarães Gomes (n. 22/07/1860, Caxias/MA; f. 24/02/1932, Rio de Janeiro/RJ)."
+    },
+    "rels": {
+        "spouses": [
+            "a189"
+        ],
+        "children": [
+            "a191",
+            "a192",
+            "a195",
+            "a196"
         ],
         "parents": [
             "virtual_1001"
@@ -519,6 +679,32 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a180",
+    "data": {
+        "first name": "José",
+        "last name": "Paulo de Azevedo Sodré Filho (2º do nome)",
+        "gender": "M",
+        "nome completo": "José Paulo de Azevedo Sodré Filho (2º do nome)",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a178",
+            "a179"
+        ],
+        "spouses": [
+            "a181"
+        ],
+        "children": [
+            "a182",
+            "a183",
+            "a184",
+            "a185",
+            "a186"
         ]
     }
 },
@@ -1006,6 +1192,26 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a202",
+    "data": {
+        "first name": "Vera",
+        "last name": "Lucia Sodré de Mattos",
+        "gender": "F",
+        "nome completo": "Vera Lucia Sodré de Mattos",
+        "birthday": "1941",
+        "confiabilidade": "confirmada",
+        "notas": "Psicóloga (nota do site). Ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado."
+    },
+    "rels": {
+        "spouses": [
+            "a203"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
     "id": "auto_17",
     "data": {
         "first name": "Veralúcia",
@@ -1036,6 +1242,47 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a181",
+    "data": {
+        "first name": "Yeda",
+        "last name": "Baião",
+        "gender": "F",
+        "nome completo": "Yeda Baião",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a180"
+        ],
+        "children": [
+            "a182",
+            "a183",
+            "a184",
+            "a185",
+            "a186"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a184",
+    "data": {
+        "first name": "Angela",
+        "last name": "Sodré",
+        "gender": "F",
+        "nome completo": "Angela Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a180",
+            "a181"
         ]
     }
 },
@@ -1189,6 +1436,29 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "h1"
+        ]
+    }
+},
+{
+    "id": "a192",
+    "data": {
+        "first name": "Eduardo",
+        "last name": "Tapajós",
+        "gender": "M",
+        "nome completo": "Eduardo Tapajós",
+        "birthday": "1928",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a190",
+            "a189"
+        ],
+        "spouses": [
+            "a193"
+        ],
+        "children": [
+            "a194"
         ]
     }
 },
@@ -1413,6 +1683,22 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a183",
+    "data": {
+        "first name": "Isabel",
+        "last name": "Sodré",
+        "gender": "F",
+        "nome completo": "Isabel Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a180",
+            "a181"
+        ]
+    }
+},
+{
     "id": "fs14",
     "data": {
         "first name": "Jesuina",
@@ -1442,6 +1728,39 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "h1"
+        ]
+    }
+},
+{
+    "id": "a185",
+    "data": {
+        "first name": "José",
+        "last name": "Paulo de Azevedo Sodré Neto (3º do nome)",
+        "gender": "M",
+        "nome completo": "José Paulo de Azevedo Sodré Neto (3º do nome)",
+        "confiabilidade": "confirmada",
+        "notas": "O qualificativo “3º do nome” é do site."
+    },
+    "rels": {
+        "parents": [
+            "a180",
+            "a181"
+        ]
+    }
+},
+{
+    "id": "a186",
+    "data": {
+        "first name": "José",
+        "last name": "Roberto Sodré",
+        "gender": "M",
+        "nome completo": "José Roberto Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a180",
+            "a181"
         ]
     }
 },
@@ -1483,6 +1802,31 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a197",
+    "data": {
+        "first name": "Luiz",
+        "last name": "Álvaro Antunes dos Santos",
+        "gender": "M",
+        "nome completo": "Luiz Álvaro Antunes dos Santos",
+        "birthday": "1937",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a196"
+        ],
+        "children": [
+            "a198",
+            "a199",
+            "a200",
+            "a201"
+        ],
+        "parents": [
+            "virtual_1002"
+        ]
+    }
+},
+{
     "id": "gm2",
     "data": {
         "first name": "Maria",
@@ -1501,6 +1845,22 @@ const F3_DATA = [
         ],
         "parents": [
             "virtual_1002"
+        ]
+    }
+},
+{
+    "id": "a182",
+    "data": {
+        "first name": "Maria",
+        "last name": "Cecilia Sodré",
+        "gender": "F",
+        "nome completo": "Maria Cecilia Sodré",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a180",
+            "a181"
         ]
     }
 },
@@ -1525,6 +1885,29 @@ const F3_DATA = [
             "a157",
             "a158",
             "a159"
+        ],
+        "parents": [
+            "virtual_1002"
+        ]
+    }
+},
+{
+    "id": "a193",
+    "data": {
+        "first name": "Maria",
+        "last name": "Clara Pereira dos Santos",
+        "gender": "F",
+        "nome completo": "Maria Clara Pereira dos Santos",
+        "birthday": "1945",
+        "confiabilidade": "confirmada",
+        "notas": "Filha de João Pereira dos Santos e Maria Reguera (dados do site)."
+    },
+    "rels": {
+        "spouses": [
+            "a192"
+        ],
+        "children": [
+            "a194"
         ],
         "parents": [
             "virtual_1002"
@@ -1568,6 +1951,23 @@ const F3_DATA = [
         "parents": [
             "fs1",
             "auto_5"
+        ]
+    }
+},
+{
+    "id": "a195",
+    "data": {
+        "first name": "Nelson",
+        "last name": "Tapajós",
+        "gender": "M",
+        "nome completo": "Nelson Tapajós",
+        "birthday": "1930",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a190",
+            "a189"
         ]
     }
 },
@@ -1626,6 +2026,49 @@ const F3_DATA = [
         ],
         "spouses": [
             "fs11"
+        ]
+    }
+},
+{
+    "id": "a196",
+    "data": {
+        "first name": "Regina",
+        "last name": "Helena Tapajós",
+        "gender": "F",
+        "nome completo": "Regina Helena Tapajós",
+        "birthday": "1941",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a190",
+            "a189"
+        ],
+        "spouses": [
+            "a197"
+        ],
+        "children": [
+            "a198",
+            "a199",
+            "a200",
+            "a201"
+        ]
+    }
+},
+{
+    "id": "a191",
+    "data": {
+        "first name": "Roberto",
+        "last name": "Tapajós",
+        "gender": "M",
+        "nome completo": "Roberto Tapajós",
+        "birthday": "1925",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a190",
+            "a189"
         ]
     }
 },
@@ -1846,6 +2289,23 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a194",
+    "data": {
+        "first name": "Fabiana",
+        "last name": "Pereira dos Santos Tapajós",
+        "gender": "F",
+        "nome completo": "Fabiana Pereira dos Santos Tapajós",
+        "birthday": "1972",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a192",
+            "a193"
+        ]
+    }
+},
+{
     "id": "3",
     "data": {
         "first name": "Francisco",
@@ -2039,6 +2499,74 @@ const F3_DATA = [
             "a107",
             "a108",
             "a109"
+        ]
+    }
+},
+{
+    "id": "a199",
+    "data": {
+        "first name": "Luís",
+        "last name": "Eduardo Tapajós Antunes dos Santos",
+        "gender": "M",
+        "nome completo": "Luís Eduardo Tapajós Antunes dos Santos",
+        "birthday": "1968",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a196",
+            "a197"
+        ]
+    }
+},
+{
+    "id": "a201",
+    "data": {
+        "first name": "Luís",
+        "last name": "Henrique Tapajós Antunes dos Santos",
+        "gender": "M",
+        "nome completo": "Luís Henrique Tapajós Antunes dos Santos",
+        "birthday": "1970",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a196",
+            "a197"
+        ]
+    }
+},
+{
+    "id": "a200",
+    "data": {
+        "first name": "Luís",
+        "last name": "Roberto Tapajós Antunes dos Santos",
+        "gender": "M",
+        "nome completo": "Luís Roberto Tapajós Antunes dos Santos",
+        "birthday": "1969",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a196",
+            "a197"
+        ]
+    }
+},
+{
+    "id": "a198",
+    "data": {
+        "first name": "Lúcia",
+        "last name": "Helena Tapajós Antunes dos Santos",
+        "gender": "F",
+        "nome completo": "Lúcia Helena Tapajós Antunes dos Santos",
+        "birthday": "1966",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a196",
+            "a197"
         ]
     }
 },
@@ -4178,6 +4706,10 @@ const F3_DATA = [
             "a169",
             "a170",
             "fs15",
+            "a178",
+            "a179",
+            "a187",
+            "a188",
             "auto_8"
         ],
         "parents": [
@@ -4215,6 +4747,10 @@ const F3_DATA = [
             "fs19",
             "a160",
             "a176",
+            "a181",
+            "a190",
+            "a202",
+            "a203",
             "auto_1",
             "auto_2",
             "auto_3",
@@ -4266,7 +4802,9 @@ const F3_DATA = [
             "a151",
             "a152",
             "a154",
-            "a162"
+            "a162",
+            "a193",
+            "a197"
         ],
         "parents": [
             "virtual_root"

@@ -2742,5 +2742,374 @@
     "geracao": 1,
     "genero": "M",
     "notas": "Natural de Ibitupã/BA (distrito de Ibicuí); reside em Camaçari/BA. Filho de Valdelício Sodré; mãe e data de nascimento não informadas."
+  },
+  {
+    "id": "a178",
+    "nome_completo": "José Paulo de Azevedo Sodré (1º do nome)",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Maria Clara Miguel Pereira (Mancala)",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M",
+    "notas": "Família Azevedo Sodré, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado. O qualificativo “1º do nome” é do site, para distinguir do filho e do neto homônimos."
+  },
+  {
+    "id": "a179",
+    "nome_completo": "Maria Clara Miguel Pereira (Mancala)",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "José Paulo de Azevedo Sodré (1º do nome)",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F",
+    "notas": "Apelido: Mancala. Filha de Miguel da Silva Pereira e Maria Clara de Carvalho Tolentino (dados do site)."
+  },
+  {
+    "id": "a180",
+    "nome_completo": "José Paulo de Azevedo Sodré Filho (2º do nome)",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré (1º do nome)",
+      "Maria Clara Miguel Pereira (Mancala)"
+    ],
+    "conjuge": "Yeda Baião",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M"
+  },
+  {
+    "id": "a181",
+    "nome_completo": "Yeda Baião",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "José Paulo de Azevedo Sodré Filho (2º do nome)",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "F"
+  },
+  {
+    "id": "a182",
+    "nome_completo": "Maria Cecilia Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré Filho (2º do nome)",
+      "Yeda Baião"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F"
+  },
+  {
+    "id": "a183",
+    "nome_completo": "Isabel Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré Filho (2º do nome)",
+      "Yeda Baião"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F"
+  },
+  {
+    "id": "a184",
+    "nome_completo": "Angela Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré Filho (2º do nome)",
+      "Yeda Baião"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F"
+  },
+  {
+    "id": "a185",
+    "nome_completo": "José Paulo de Azevedo Sodré Neto (3º do nome)",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré Filho (2º do nome)",
+      "Yeda Baião"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M",
+    "notas": "O qualificativo “3º do nome” é do site."
+  },
+  {
+    "id": "a186",
+    "nome_completo": "José Roberto Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré Filho (2º do nome)",
+      "Yeda Baião"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M"
+  },
+  {
+    "id": "a187",
+    "nome_completo": "Maria José Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Antônio Nunes Pinto de Miranda",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F",
+    "notas": "Família Sodré de Miranda, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado."
+  },
+  {
+    "id": "a188",
+    "nome_completo": "Antônio Nunes Pinto de Miranda",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Maria José Sodré",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M"
+  },
+  {
+    "id": "a189",
+    "nome_completo": "Dulce Sodré de Miranda",
+    "nascimento": "08/03/1902, Salvador/BA",
+    "falecimento": "19/06/1997, São Paulo/SP (95 anos)",
+    "pais": [
+      "Maria José Sodré",
+      "Antônio Nunes Pinto de Miranda"
+    ],
+    "conjuge": "Hugo Tapajós",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "F",
+    "notas": "Casamento em 1924."
+  },
+  {
+    "id": "a190",
+    "nome_completo": "Hugo Tapajós",
+    "nascimento": "02/08/1901, São Paulo/SP",
+    "falecimento": "21/07/1983, São Paulo/SP",
+    "pais": null,
+    "conjuge": "Dulce Sodré de Miranda",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Filho de Manoel Pedro Monteiro Tapajós (Maneco, pseudônimo Leon Tupi; n. 29/04/1857, Manaus/AM; f. 24/05/1936, Rio de Janeiro/RJ) e Adolphina Augusta Guimarães Gomes (n. 22/07/1860, Caxias/MA; f. 24/02/1932, Rio de Janeiro/RJ)."
+  },
+  {
+    "id": "a191",
+    "nome_completo": "Roberto Tapajós",
+    "nascimento": "04/02/1925, São Paulo/SP",
+    "falecimento": "São Paulo/SP (sem data)",
+    "pais": [
+      "Hugo Tapajós",
+      "Dulce Sodré de Miranda"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M"
+  },
+  {
+    "id": "a192",
+    "nome_completo": "Eduardo Tapajós",
+    "nascimento": "03/08/1928, São Paulo/SP",
+    "falecimento": "04/01/1998, São Paulo/SP (70 anos)",
+    "pais": [
+      "Hugo Tapajós",
+      "Dulce Sodré de Miranda"
+    ],
+    "conjuge": "Maria Clara Pereira dos Santos",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M"
+  },
+  {
+    "id": "a193",
+    "nome_completo": "Maria Clara Pereira dos Santos",
+    "nascimento": "16/04/1945, Recife/PE",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Eduardo Tapajós",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F",
+    "notas": "Filha de João Pereira dos Santos e Maria Reguera (dados do site)."
+  },
+  {
+    "id": "a194",
+    "nome_completo": "Fabiana Pereira dos Santos Tapajós",
+    "nascimento": "15/03/1972, Rio de Janeiro/RJ",
+    "falecimento": null,
+    "pais": [
+      "Eduardo Tapajós",
+      "Maria Clara Pereira dos Santos"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F"
+  },
+  {
+    "id": "a195",
+    "nome_completo": "Nelson Tapajós",
+    "nascimento": "22/12/1930, São Paulo/SP",
+    "falecimento": "25/07/1995, São Paulo/SP (65 anos)",
+    "pais": [
+      "Hugo Tapajós",
+      "Dulce Sodré de Miranda"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M"
+  },
+  {
+    "id": "a196",
+    "nome_completo": "Regina Helena Tapajós",
+    "nascimento": "13/11/1941, São Paulo/SP",
+    "falecimento": null,
+    "pais": [
+      "Hugo Tapajós",
+      "Dulce Sodré de Miranda"
+    ],
+    "conjuge": "Luiz Álvaro Antunes dos Santos",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F"
+  },
+  {
+    "id": "a197",
+    "nome_completo": "Luiz Álvaro Antunes dos Santos",
+    "nascimento": "21/09/1937, São Paulo/SP",
+    "falecimento": "10/09/2021, São Paulo/SP",
+    "pais": null,
+    "conjuge": "Regina Helena Tapajós",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M"
+  },
+  {
+    "id": "a198",
+    "nome_completo": "Lúcia Helena Tapajós Antunes dos Santos",
+    "nascimento": "18/11/1966, São Paulo/SP",
+    "falecimento": null,
+    "pais": [
+      "Regina Helena Tapajós",
+      "Luiz Álvaro Antunes dos Santos"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F"
+  },
+  {
+    "id": "a199",
+    "nome_completo": "Luís Eduardo Tapajós Antunes dos Santos",
+    "nascimento": "11/06/1968, São Paulo/SP",
+    "falecimento": null,
+    "pais": [
+      "Regina Helena Tapajós",
+      "Luiz Álvaro Antunes dos Santos"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "M"
+  },
+  {
+    "id": "a200",
+    "nome_completo": "Luís Roberto Tapajós Antunes dos Santos",
+    "nascimento": "11/07/1969, São Paulo/SP",
+    "falecimento": null,
+    "pais": [
+      "Regina Helena Tapajós",
+      "Luiz Álvaro Antunes dos Santos"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "M"
+  },
+  {
+    "id": "a201",
+    "nome_completo": "Luís Henrique Tapajós Antunes dos Santos",
+    "nascimento": "22/11/1970, São Paulo/SP",
+    "falecimento": null,
+    "pais": [
+      "Regina Helena Tapajós",
+      "Luiz Álvaro Antunes dos Santos"
+    ],
+    "conjuge": null,
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "M"
+  },
+  {
+    "id": "a202",
+    "nome_completo": "Vera Lucia Sodré de Mattos",
+    "nascimento": "1941",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Felippe de San Tiago Dantas Barbosa Quental",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F",
+    "notas": "Psicóloga (nota do site). Ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado."
+  },
+  {
+    "id": "a203",
+    "nome_completo": "Felippe de San Tiago Dantas Barbosa Quental",
+    "nascimento": "1936, Rio de Janeiro/RJ",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Vera Lucia Sodré de Mattos",
+    "fonte": "Memória de Família (memoriadefamilia.com.br, Priscilla Bueno) — livro Os Carneiro de Mendonça",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M",
+    "notas": "Filho de João José Barbosa Quental (n. 06/01/1906, Rio de Janeiro/RJ; f. 02/1965) e Dulce Maria de San Tiago Dantas (n. 17/08/1914, Recife/PE; f. 27/03/1972, Rio de Janeiro/RJ). Outra cônjuge indicada no site: Maria Helena Rossi (n. 1939, Rio de Janeiro/RJ), com filhos Dulce Maria Rossi Quental (n. 1960, RJ) e Alexandre Rossi Quental (n. 1962, RJ)."
   }
 ]
