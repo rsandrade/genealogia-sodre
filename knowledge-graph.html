@@ -1257,20 +1257,22 @@ function centerF3Tree(f3Chart, options = {}) {
       targetCy = matrix.f;
     }
   }
-  if (targetCx == null && centerMode === 'main') {
-    const mainCard = svg.querySelector('.card-main') || svg.querySelector('.card-depth-0');
-    const mainCardCont = mainCard ? mainCard.closest('.card_cont') : null;
-    if (mainCardCont && mainCardCont.transform && mainCardCont.transform.baseVal.length) {
-      const matrix = mainCardCont.transform.baseVal.consolidate().matrix;
-      targetCx = matrix.e;
-      targetCy = matrix.f;
+  if (targetCx == null) {
+    if (centerMode === 'main') {
+      const mainCard = svg.querySelector('.card-main') || svg.querySelector('.card-depth-0');
+      const mainCardCont = mainCard ? mainCard.closest('.card_cont') : null;
+      if (mainCardCont && mainCardCont.transform && mainCardCont.transform.baseVal.length) {
+        const matrix = mainCardCont.transform.baseVal.consolidate().matrix;
+        targetCx = matrix.e;
+        targetCy = matrix.f;
+      } else {
+        targetCx = bbox.x + bbox.width / 2;
+        targetCy = bbox.y + bbox.height / 2;
+      }
     } else {
       targetCx = bbox.x + bbox.width / 2;
       targetCy = bbox.y + bbox.height / 2;
     }
-  } else {
-    targetCx = bbox.x + bbox.width / 2;
-    targetCy = bbox.y + bbox.height / 2;
   }
   
   const offsetX = options.offsetX || 0;
@@ -1427,9 +1429,21 @@ function filterData() {
       if (d.rels.spouses) d.rels.spouses.forEach(s => keepIds.add(s));
     });
     const expanded = F3_DATA.filter(d => keepIds.has(d.id));
+    // O family-chart percorre os filhos do main: se uma relação aponta para um id
+    // fora do subconjunto filtrado ele quebra com "cannot read properties of undefined (reading 'rels')".
+    // Então poda qualquer referência a id ausente antes de entregar o dataset ao chart.
+    const keepSet = new Set(expanded.map(d => d.id));
+    const pruned = expanded.map(d => {
+      const rels = {};
+      ['parents', 'spouses', 'children'].forEach(k => {
+        const arr = (d.rels || {})[k];
+        if (arr) rels[k] = arr.filter(id => keepSet.has(id));
+      });
+      return { ...d, rels };
+    });
     const container = document.getElementById('FamilyChart');
     container.innerHTML = '';
-    f3Chart = f3.createChart('#FamilyChart', expanded).setTransitionTime(500).setCardXSpacing(420).setCardYSpacing(220);
+    f3Chart = f3.createChart('#FamilyChart', pruned).setTransitionTime(500).setCardXSpacing(420).setCardYSpacing(220);
     const f3Card = f3Chart.setCardSvg();
     f3Card.setDim && f3Card.setDim({width: 280, height: 100});
     f3Card.setCardDim({width: 280, height: 100});
@@ -1444,7 +1458,11 @@ function filterData() {
     });
     f3Chart.setAncestryDepth(2);
     f3Chart.setProgenyDepth(4);
-    f3Chart.updateMainId('virtual_root');
+    // No modo filtrado o virtual_root pode ficar fora de "expanded" (ele só é pai dos
+    // virtual_10xx); pedir updateMainId de um id ausente quebra a renderização.
+    const mainId = expanded.some(d => d.id === 'virtual_root') ? 'virtual_root'
+      : (expanded.some(d => d.id === 'gp1') ? 'gp1' : (expanded[0] ? expanded[0].id : null));
+    if (mainId) f3Chart.updateMainId(mainId);
     f3Chart.updateTree({initial: true});
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
