@@ -108,8 +108,9 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 .child-card{position:relative}
 .child-card .child-name{padding-right:0}
 .child-card{padding-right:2.6rem}
+.person{padding-right:2.6rem}
 .sibling-group-header{padding:0 1.9rem}
-.card-info-btn{position:absolute;top:0.5rem;right:0.55rem;width:1.55rem;height:1.55rem;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--parchment);color:var(--ink-muted);font-family:'Playfair Display',serif;font-size:0.78rem;font-weight:700;font-style:italic;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.55;transition:opacity .2s ease,color .2s ease,border-color .2s ease}
+.card-info-btn{opacity:.7;position:absolute;top:0.5rem;right:0.55rem;width:1.55rem;height:1.55rem;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--parchment);color:var(--ink-muted);font-family:'Playfair Display',serif;font-size:0.78rem;font-weight:700;font-style:italic;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.55;transition:opacity .2s ease,color .2s ease,border-color .2s ease}
 .child-card:hover .card-info-btn{opacity:1}
 .card-info-btn:hover,.card-info-btn:focus-visible{opacity:1;color:var(--gold);border-color:var(--gold);outline:none}
 .child-facts{font-size:.98rem;color:var(--ink-light);margin-top:.2rem}
@@ -139,7 +140,27 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 .m-fontes a{display:block;font-size:.92rem;color:var(--gold);line-height:1.45;margin-bottom:.2rem;word-break:break-word}
 .m-fonte-t{font-size:.92rem;color:var(--ink-light);line-height:1.45}
 .m-notas{margin-top:.9rem;padding:.8rem .9rem;background:var(--parchment-deep);border-left:3px solid var(--gold);border-radius:var(--radius);line-height:1.45;color:var(--ink-light)}
-@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.child-card{padding-right:3.4rem}.sibling-group-header{padding:0 2.8rem}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}.group-info-btn{width:2.2rem;height:2.2rem;font-size:.9rem}}
+
+@media(max-width:820px){
+  .cousin-tier{flex-direction:column;overflow-x:visible;gap:1.2rem}
+  .sibling-group{max-width:none;width:100%;min-width:0}
+  .card-info-btn{width:2.4rem;height:2.4rem;font-size:.95rem}
+  .group-info-btn{width:2.4rem;height:2.4rem;font-size:.95rem}
+  .child-card,.person{padding-right:3rem}
+  .sibling-group-header{padding:0 2.4rem}
+}
+@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.child-card,.person{padding-right:3.4rem}.sibling-group-header{padding:0 2.8rem}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}.group-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}.modal-close{width:2.4rem;height:2.4rem;font-size:1.3rem}}
+
+@media(max-width:640px){
+  .cousin-tier{flex-direction:column;overflow-x:visible;gap:1.06rem}
+  .sibling-group{max-width:none;width:100%;min-width:0}
+  .child-name,.child-facts,.child-kin,.sibling-group-header{hyphens:manual}
+  .sibling-group-header{font-size:1.25rem}
+  .stats-row{gap:1.2rem}
+  .stat-item+.stat-item::before{left:-0.6rem}
+  .stat-num{font-size:2.6rem}
+  .stat-label{font-size:.85rem;letter-spacing:.08em}
+}
 </style>
 </head>
 <body>
@@ -827,25 +848,25 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
       if(rec){
         if(noteEl) noteEl.remove();
         var f='';
-        if(rec.nascimento) f+='n. '+rec.nascimento;
-        var obd=splitEvent(rec.falecimento).date; if(obd) f+=(f?' · ':'')+'f. '+obd;
+        if(rec.nascimento) f+='n.\u00a0'+rec.nascimento;
+        var obd=splitEvent(rec.falecimento).date; if(obd) f+=(f?' · ':'')+'f.\u00a0'+obd;
         if(f) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(f)+'</div>');
         /* card: só nome, datas, cônjuge e nº de filhos — o resto vai para o modal */
         var cj=conjList(rec), kk=kidsOf(rec), kin=[];
-        if(cj.length) kin.push('<span class="kin-label">cônjuge:</span> '+esc(cj.join(' e ')));
-        if(kk.length) kin.push(kk.length+(kk.length===1?' filho':' filhos'));
+        if(cj.length) kin.push('<span class="kin-label">cônjuge:</span>&nbsp;'+esc(cj.join(' e ')));
+        if(kk.length) kin.push(kk.length+(kk.length===1?'\u00a0filho':'\u00a0filhos'));
         if(kin.length) card.insertAdjacentHTML('beforeend','<div class="child-kin">'+kin.join(' · ')+'</div>');
       } else if(noteEl){
         /* sem registro no JSON: aproveita datas/cônjuge escritos na nota e manda o resto para o modal */
         var pb=parseNote(note);
         if(!pb.spouse){ var dos0=findDossier(name,null); if(dos0&&dos0.conjuge) pb.spouse=dos0.conjuge; }
         var nf='';
-        if(pb.birth) nf+='n. '+pb.birth;
-        if(pb.death){ var dd=splitEvent(pb.death).date; if(dd) nf+=(nf?' · ':'')+'f. '+dd; }
+        if(pb.birth) nf+='n.\u00a0'+pb.birth;
+        if(pb.death){ var dd=splitEvent(pb.death).date; if(dd) nf+=(nf?' · ':'')+'f.\u00a0'+dd; }
         if(nf) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(nf)+'</div>');
         var kin2=[];
-        if(pb.spouse) kin2.push('<span class="kin-label">cônjuge:</span> '+esc(pb.spouse));
-        if(pb.kids) kin2.push(pb.kids+(pb.kids===1?' filho':' filhos'));
+        if(pb.spouse) kin2.push('<span class="kin-label">cônjuge:</span>&nbsp;'+esc(pb.spouse));
+        if(pb.kids) kin2.push(pb.kids+(pb.kids===1?'\u00a0filho':'\u00a0filhos'));
         if(kin2.length) card.insertAdjacentHTML('beforeend','<div class="child-kin">'+kin2.join(' · ')+'</div>');
         noteEl.remove();
       }
@@ -865,6 +886,18 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
       g.insertBefore(b, g.firstChild);
       subs.forEach(function(s){ s.remove(); });
     });
+    /* evita quebras feias: junta partículas (de/do/da/dos/das/e) ao nome seguinte e o "·" ao item seguinte */
+    function nbNodes(el){
+      var w=document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n, arr=[];
+      while((n=w.nextNode())) arr.push(n);
+      arr.forEach(function(t){
+        var v=t.nodeValue;
+        if(!v) return;
+        v=v.replace(/\b(de|do|da|dos|das)\s+/gi,'$1\u00a0').replace(/\be\s+/g,'e\u00a0').replace(/ · /g,' ·\u00a0');
+        if(v!==t.nodeValue) t.nodeValue=v;
+      });
+    }
+    document.querySelectorAll('.child-name,.child-facts,.child-kin,.sibling-group-header,.person-name,.child-kin .kin-label').forEach(nbNodes);
     /* blocos "person" do tronco/ancestrais prováveis: nome + i, detalhes no modal */
     document.querySelectorAll('.person').forEach(function(p){
       var dets=[].slice.call(p.querySelectorAll('.person-detail'));
