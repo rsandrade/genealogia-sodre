@@ -1,5 +1,5 @@
 // Auto-generated from data/membros_encontrados.json
-// Total: 255 entries, mainId: virtual_root
+// Total: 281 entries, mainId: virtual_root
 const F3_DATA = [
 {
     "id": "auto_8",
@@ -44,6 +44,28 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a223",
+    "data": {
+        "first name": "Antônio",
+        "last name": "Madeira Brandão",
+        "gender": "M",
+        "nome completo": "Antônio Madeira Brandão",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a222"
+        ],
+        "children": [
+            "a224",
+            "a226"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
     "id": "a188",
     "data": {
         "first name": "Antônio",
@@ -58,6 +80,30 @@ const F3_DATA = [
         ],
         "children": [
             "a189"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
+    "id": "a205",
+    "data": {
+        "first name": "Cândida",
+        "last name": "Rosa Ribeiro de Almeida",
+        "gender": "F",
+        "nome completo": "Cândida Rosa Ribeiro de Almeida",
+        "birthday": "1831",
+        "confiabilidade": "confirmada",
+        "notas": "Também grafada Cândida Ribeiro de Almeida Sodré (ANM) e Cândida Rosa Ribeiro (parentesco.com.br)."
+    },
+    "rels": {
+        "spouses": [
+            "a204"
+        ],
+        "children": [
+            "a206",
+            "a208"
         ],
         "parents": [
             "virtual_1000"
@@ -89,6 +135,30 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a204",
+    "data": {
+        "first name": "José",
+        "last name": "Paulo de Azevedo Sodré (1825)",
+        "gender": "M",
+        "nome completo": "José Paulo de Azevedo Sodré (1825)",
+        "birthday": "1825",
+        "confiabilidade": "confirmada",
+        "notas": "Fazendeiro e coronel. Casou em Maricá/RJ com Cândida Rosa Ribeiro (n. 04/09/1831, Maricá/RJ). Filiação não informada. PROVÁVEL MESMO RAMO do José Paulo de Azevedo Sodré (1º do nome) do site Memória de Família — ligação não confirmada. NÃO confundir com José Paulo de Azevedo Sodré (2º do nome), José Paulo de Azevedo Sodré Neto (3º do nome) nem com o médico José Paulo de Azevedo Sodré (1901–1975)."
+    },
+    "rels": {
+        "spouses": [
+            "a205"
+        ],
+        "children": [
+            "a206",
+            "a208"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
     "id": "a178",
     "data": {
         "first name": "José",
@@ -96,7 +166,7 @@ const F3_DATA = [
         "gender": "M",
         "nome completo": "José Paulo de Azevedo Sodré (1º do nome)",
         "confiabilidade": "confirmada",
-        "notas": "Família Azevedo Sodré, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado. O qualificativo “1º do nome” é do site, para distinguir do filho e do neto homônimos."
+        "notas": "Família Azevedo Sodré, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado. O qualificativo “1º do nome” é do site, para distinguir do filho e do neto homônimos. PROVÁVEL correspondência com José Paulo de Azevedo Sodré (n. 27/06/1825, Itaboraí/RJ; × Cândida Rosa Ribeiro de Almeida), do ramo Azevedo Sodré do Rio de Janeiro (parentesco.com.br) — não confirmada."
     },
     "rels": {
         "spouses": [
@@ -208,6 +278,29 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a222",
+    "data": {
+        "first name": "Maria",
+        "last name": "Rosa Sodré Sandoval",
+        "gender": "F",
+        "nome completo": "Maria Rosa Sodré Sandoval",
+        "confiabilidade": "confirmada",
+        "notas": "Família Sodré Sandoval, de Oeiras/PI — ramo sem ligação identificada com os demais Sodré. Filiação não informada."
+    },
+    "rels": {
+        "spouses": [
+            "a223"
+        ],
+        "children": [
+            "a224",
+            "a226"
+        ],
+        "parents": [
+            "virtual_1000"
+        ]
+    }
+},
+{
     "id": "gp2",
     "data": {
         "first name": "Rita",
@@ -308,6 +401,77 @@ const F3_DATA = [
         ],
         "parents": [
             "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a227",
+    "data": {
+        "first name": "Anacleto",
+        "last name": "Pereira Sodré",
+        "gender": "M",
+        "nome completo": "Anacleto Pereira Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Pai do cantor e compositor Raimundo Sodré. Ramo de Ipirá/BA — ligação com os demais Sodré não identificada."
+    },
+    "rels": {
+        "spouses": [
+            "a228"
+        ],
+        "children": [
+            "a229"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a208",
+    "data": {
+        "first name": "Antônio",
+        "last name": "Augusto de Azevedo Sodré",
+        "gender": "M",
+        "nome completo": "Antônio Augusto de Azevedo Sodré",
+        "birthday": "1864",
+        "confiabilidade": "confirmada",
+        "notas": "Médico, professor e político. Formou-se em 1885; com 21 anos tirou 1º lugar no concurso de professor, mas não foi nomeado por ser “criança demais para ser professor”; repetiu o 1º lugar em 1886. Fundou o Brazil Médico (1887). Casou em 1889 com D. Luzia Sales, neta do Visconde de Mauá e do Barão de Irapuá. Presidente da Academia Nacional de Medicina (1905–1907), patrono da cadeira 31. Prefeito do Distrito Federal de 06/05/1916 a 15/01/1917 — instituiu as feiras livres, criou o serviço médico escolar e a merenda; renunciou por não ter o orçamento aceito. NÃO confundir com os homônimos anteriores do ramo de José Paulo (1825)."
+    },
+    "rels": {
+        "parents": [
+            "a204",
+            "a205"
+        ],
+        "spouses": [
+            "a209"
+        ],
+        "children": [
+            "a211",
+            "a221"
+        ]
+    }
+},
+{
+    "id": "a206",
+    "data": {
+        "first name": "Antônio",
+        "last name": "Cândido de Azevedo Sodré",
+        "gender": "M",
+        "nome completo": "Antônio Cândido de Azevedo Sodré",
+        "birthday": "1856",
+        "confiabilidade": "confirmada",
+        "notas": "Casou em 30/07/1888, em Porto Alegre/RS, com Helena Ferreira Porto (n. 17/09/1872, Rio de Janeiro/RJ), filha de José Ferreira Porto (n. 15/08/1807, Santo Antônio da Patrulha/RS; f. 29/12/1881, Porto Alegre/RS) e Eugenia Marcondes Jobim (n. 11/11/1831, Barra Mansa/RJ); neta materna do conselheiro José Martins da Cruz Jobim (n. 26/02/1802, Rio Pardo/RS; f. 23/08/1878, Rio de Janeiro/RJ), senador do Império pelo Espírito Santo (1851–1878)."
+    },
+    "rels": {
+        "parents": [
+            "a204",
+            "a205"
+        ],
+        "spouses": [
+            "a207"
+        ],
+        "children": [
+            "a210"
         ]
     }
 },
@@ -544,6 +708,28 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a207",
+    "data": {
+        "first name": "Helena",
+        "last name": "Ferreira Porto",
+        "gender": "F",
+        "nome completo": "Helena Ferreira Porto",
+        "birthday": "1872",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a206"
+        ],
+        "children": [
+            "a210"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
     "id": "fs5",
     "data": {
         "first name": "Horácio",
@@ -761,6 +947,69 @@ const F3_DATA = [
         ],
         "spouses": [
             "auto_9"
+        ]
+    }
+},
+{
+    "id": "a228",
+    "data": {
+        "first name": "Laura",
+        "last name": "Rosa Brandão",
+        "gender": "F",
+        "nome completo": "Laura Rosa Brandão",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a227"
+        ],
+        "children": [
+            "a229"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a225",
+    "data": {
+        "first name": "Lourenço",
+        "last name": "Antônio Marreiros de Castello Branco",
+        "gender": "M",
+        "nome completo": "Lourenço Antônio Marreiros de Castello Branco",
+        "birthday": "1809",
+        "confiabilidade": "confirmada",
+        "notas": "Tio e marido de Rosa Maria Sodré Sandoval Castello Branco."
+    },
+    "rels": {
+        "spouses": [
+            "a224"
+        ],
+        "parents": [
+            "virtual_1001"
+        ]
+    }
+},
+{
+    "id": "a209",
+    "data": {
+        "first name": "Luzia",
+        "last name": "Salles",
+        "gender": "F",
+        "nome completo": "Luzia Salles",
+        "confiabilidade": "confirmada",
+        "notas": "Também grafada Luiza Salles. Neta do Visconde de Mauá e do Barão de Irapuá."
+    },
+    "rels": {
+        "spouses": [
+            "a208"
+        ],
+        "children": [
+            "a211"
+        ],
+        "parents": [
+            "virtual_1001"
         ]
     }
 },
@@ -1081,6 +1330,27 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a224",
+    "data": {
+        "first name": "Rosa",
+        "last name": "Maria Sodré Sandoval Castello Branco",
+        "gender": "F",
+        "nome completo": "Rosa Maria Sodré Sandoval Castello Branco",
+        "birthday": "1829",
+        "confiabilidade": "confirmada",
+        "notas": "Casou em 08/01/1846, em Oeiras, com seu tio Lourenço Antônio Marreiros de Castello Branco."
+    },
+    "rels": {
+        "parents": [
+            "a222",
+            "a223"
+        ],
+        "spouses": [
+            "a225"
+        ]
+    }
+},
+{
     "id": "auto_22",
     "data": {
         "first name": "Sofísio",
@@ -1271,6 +1541,33 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a210",
+    "data": {
+        "first name": "Alcindo",
+        "last name": "de Azevedo Sodré",
+        "gender": "M",
+        "nome completo": "Alcindo de Azevedo Sodré",
+        "birthday": "1895",
+        "confiabilidade": "confirmada",
+        "notas": "Advogado (1916) e médico (1921). Mentor e primeiro diretor do Museu Imperial de Petrópolis, inaugurado em 16/03/1943. Casou com a prima legítima Zulmira de Azevedo Sodré."
+    },
+    "rels": {
+        "parents": [
+            "a206",
+            "a207"
+        ],
+        "spouses": [
+            "a211"
+        ],
+        "children": [
+            "a212",
+            "a213",
+            "a214",
+            "a215"
+        ]
+    }
+},
+{
     "id": "a184",
     "data": {
         "first name": "Angela",
@@ -1299,6 +1596,22 @@ const F3_DATA = [
         "parents": [
             "fs1",
             "auto_5"
+        ]
+    }
+},
+{
+    "id": "a226",
+    "data": {
+        "first name": "Anna",
+        "last name": "Carolina Violante Sodré Menezes Castello Branco",
+        "gender": "F",
+        "nome completo": "Anna Carolina Violante Sodré Menezes Castello Branco",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a222",
+            "a223"
         ]
     }
 },
@@ -1630,6 +1943,23 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a221",
+    "data": {
+        "first name": "Fábio",
+        "last name": "de Azevedo Sodré",
+        "gender": "M",
+        "nome completo": "Fábio de Azevedo Sodré",
+        "birthday": "1891",
+        "confiabilidade": "confirmada",
+        "notas": "Médico neuropsiquiatra e político. Filho de Antônio Augusto de Azevedo Sodré; bisneto do Visconde de Mauá. Deputado estadual (1915–1922) e deputado federal constituinte pelo Rio de Janeiro (1934). Mãe não indicada na fonte."
+    },
+    "rels": {
+        "parents": [
+            "a208"
+        ]
+    }
+},
+{
     "id": "a154",
     "data": {
         "first name": "Gerosina",
@@ -1739,7 +2069,7 @@ const F3_DATA = [
         "gender": "M",
         "nome completo": "José Paulo de Azevedo Sodré Neto (3º do nome)",
         "confiabilidade": "confirmada",
-        "notas": "O qualificativo “3º do nome” é do site."
+        "notas": "O qualificativo “3º do nome” é do site. PROVÁVEL o médico José Paulo de Azevedo Sodré (n. 25/07/1901, Rio de Janeiro/RJ; f. 31/01/1975, Vassouras/RJ), membro da Academia Nacional de Medicina (cadeira 31, patrono Antônio Augusto de Azevedo Sodré); a biografia da ANM o dá como filho de José Paulo de Azevedo Sodré e D. Isabel Alves Sodré (≠ Yeda Baião) e sobrinho de Antônio Augusto — datas e filiação a confirmar."
     },
     "rels": {
         "parents": [
@@ -2030,6 +2360,24 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a229",
+    "data": {
+        "first name": "Raimundo",
+        "last name": "Sodré",
+        "gender": "M",
+        "nome completo": "Raimundo Sodré",
+        "birthday": "1947",
+        "confiabilidade": "confirmada",
+        "notas": "Cantor e compositor; nome completo Raimundo Nonato Pereira Sodré. Ficou nacionalmente conhecido com “A Massa” (Festival da Nova MPB 80), disco de ouro."
+    },
+    "rels": {
+        "parents": [
+            "a227",
+            "a228"
+        ]
+    }
+},
+{
     "id": "a196",
     "data": {
         "first name": "Regina",
@@ -2093,6 +2441,32 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a211",
+    "data": {
+        "first name": "Zulmira",
+        "last name": "de Azevedo Sodré",
+        "gender": "F",
+        "nome completo": "Zulmira de Azevedo Sodré",
+        "confiabilidade": "confirmada",
+        "notas": "Nascida no Rio de Janeiro/RJ. Filha de Antônio Augusto de Azevedo Sodré e Luiza Salles; prima legítima de Alcindo."
+    },
+    "rels": {
+        "parents": [
+            "a208",
+            "a209"
+        ],
+        "spouses": [
+            "a210"
+        ],
+        "children": [
+            "a212",
+            "a213",
+            "a214",
+            "a215"
+        ]
+    }
+},
+{
     "id": "valdivino_alzira_conjuge",
     "data": {
         "first name": "Alzira",
@@ -2120,6 +2494,30 @@ const F3_DATA = [
             "valdivino_7",
             "valdivino_8",
             "valdivino_9"
+        ]
+    }
+},
+{
+    "id": "a216",
+    "data": {
+        "first name": "Antônio",
+        "last name": "Carlos Noronha Portella",
+        "gender": "M",
+        "nome completo": "Antônio Carlos Noronha Portella",
+        "birthday": "1928",
+        "confiabilidade": "confirmada",
+        "notas": "Advogado, vereador em Petrópolis (1951–1955), deputado estadual, jornalista e editor; fundou o “Diário de Petrópolis” (1954)."
+    },
+    "rels": {
+        "spouses": [
+            "a215"
+        ],
+        "children": [
+            "a217",
+            "a218"
+        ],
+        "parents": [
+            "virtual_1003"
         ]
     }
 },
@@ -2202,6 +2600,23 @@ const F3_DATA = [
         "parents": [
             "a152",
             "a151"
+        ]
+    }
+},
+{
+    "id": "a213",
+    "data": {
+        "first name": "Celina",
+        "last name": "de Azevedo Sodré",
+        "gender": "F",
+        "nome completo": "Celina de Azevedo Sodré",
+        "birthday": "1926",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a210",
+            "a211"
         ]
     }
 },
@@ -2352,6 +2767,23 @@ const F3_DATA = [
         "parents": [
             "a152",
             "a151"
+        ]
+    }
+},
+{
+    "id": "a214",
+    "data": {
+        "first name": "Gilda",
+        "last name": "de Azevedo Sodré",
+        "gender": "F",
+        "nome completo": "Gilda de Azevedo Sodré",
+        "birthday": "1928",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a210",
+            "a211"
         ]
     }
 },
@@ -2588,6 +3020,24 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a212",
+    "data": {
+        "first name": "Marília",
+        "last name": "de Azevedo Sodré",
+        "gender": "F",
+        "nome completo": "Marília de Azevedo Sodré",
+        "birthday": "1925",
+        "confiabilidade": "confirmada",
+        "notas": "Oficial de Chancelaria do Itamaraty; serviu em Paris entre 1970 e 1990. Solteira. Faleceu em Copacabana, Rio de Janeiro/RJ."
+    },
+    "rels": {
+        "parents": [
+            "a210",
+            "a211"
+        ]
+    }
+},
+{
     "id": "f10b",
     "data": {
         "first name": "Maximiano",
@@ -2728,6 +3178,31 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a215",
+    "data": {
+        "first name": "Rosa",
+        "last name": "Maria de Azevedo Sodré",
+        "gender": "F",
+        "nome completo": "Rosa Maria de Azevedo Sodré",
+        "birthday": "1930",
+        "confiabilidade": "confirmada",
+        "notas": "Faleceu no Rio de Janeiro/RJ. Casou em Petrópolis, por volta de 1950, com Antônio Carlos Noronha Portella (n. 27/04/1928, Petrópolis/RJ; f. 19/02/2008, Petrópolis/RJ), advogado, vereador (1951–1955), deputado estadual, jornalista e editor; fundou em 1954 o “Diário de Petrópolis”, vendido em 1972 à família Carneiro Dias."
+    },
+    "rels": {
+        "parents": [
+            "a210",
+            "a211"
+        ],
+        "spouses": [
+            "a216"
+        ],
+        "children": [
+            "a217",
+            "a218"
+        ]
+    }
+},
+{
     "id": "vno",
     "data": {
         "first name": "Valdenor",
@@ -2808,6 +3283,29 @@ const F3_DATA = [
     "rels": {
         "parents": [
             "deusdete_ps"
+        ]
+    }
+},
+{
+    "id": "a218",
+    "data": {
+        "first name": "Alcindo",
+        "last name": "Sodré Portella",
+        "gender": "M",
+        "nome completo": "Alcindo Sodré Portella",
+        "birthday": "1953",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a216",
+            "a215"
+        ],
+        "spouses": [
+            "a219"
+        ],
+        "children": [
+            "a220"
         ]
     }
 },
@@ -2947,6 +3445,23 @@ const F3_DATA = [
         "parents": [
             "f10b",
             "f10"
+        ]
+    }
+},
+{
+    "id": "a217",
+    "data": {
+        "first name": "Carlos",
+        "last name": "Sodré Portella",
+        "gender": "M",
+        "nome completo": "Carlos Sodré Portella",
+        "birthday": "1951",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a216",
+            "a215"
         ]
     }
 },
@@ -3451,6 +3966,24 @@ const F3_DATA = [
         "parents": [
             "f10b",
             "f10"
+        ]
+    }
+},
+{
+    "id": "a219",
+    "data": {
+        "first name": "Luciane",
+        "last name": "Guimarães",
+        "gender": "F",
+        "nome completo": "Luciane Guimarães",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "spouses": [
+            "a218"
+        ],
+        "children": [
+            "a220"
         ]
     }
 },
@@ -4462,6 +4995,22 @@ const F3_DATA = [
     }
 },
 {
+    "id": "a220",
+    "data": {
+        "first name": "Luis",
+        "last name": "Paulo Guimarães Portella",
+        "gender": "M",
+        "nome completo": "Luis Paulo Guimarães Portella",
+        "confiabilidade": "confirmada"
+    },
+    "rels": {
+        "parents": [
+            "a218",
+            "a219"
+        ]
+    }
+},
+{
     "id": "a129",
     "data": {
         "first name": "Luiz",
@@ -4710,6 +5259,10 @@ const F3_DATA = [
             "a179",
             "a187",
             "a188",
+            "a204",
+            "a205",
+            "a222",
+            "a223",
             "auto_8"
         ],
         "parents": [
@@ -4751,6 +5304,11 @@ const F3_DATA = [
             "a190",
             "a202",
             "a203",
+            "a207",
+            "a209",
+            "a225",
+            "a227",
+            "a228",
             "auto_1",
             "auto_2",
             "auto_3",
@@ -4824,7 +5382,8 @@ const F3_DATA = [
         "children": [
             "f3",
             "f8c",
-            "f10b"
+            "f10b",
+            "a216"
         ],
         "parents": [
             "virtual_root"

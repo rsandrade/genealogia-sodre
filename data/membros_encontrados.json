@@ -2754,7 +2754,7 @@
     "confiabilidade": "confirmada",
     "geracao": 0,
     "genero": "M",
-    "notas": "Família Azevedo Sodré, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado. O qualificativo “1º do nome” é do site, para distinguir do filho e do neto homônimos."
+    "notas": "Família Azevedo Sodré, ramo sem ligação identificada com os demais Sodré. Fonte secundária (árvore publicada); sem registro primário localizado. O qualificativo “1º do nome” é do site, para distinguir do filho e do neto homônimos. PROVÁVEL correspondência com José Paulo de Azevedo Sodré (n. 27/06/1825, Itaboraí/RJ; × Cândida Rosa Ribeiro de Almeida), do ramo Azevedo Sodré do Rio de Janeiro (parentesco.com.br) — não confirmada."
   },
   {
     "id": "a179",
@@ -2855,7 +2855,7 @@
     "confiabilidade": "confirmada",
     "geracao": 2,
     "genero": "M",
-    "notas": "O qualificativo “3º do nome” é do site."
+    "notas": "O qualificativo “3º do nome” é do site. PROVÁVEL o médico José Paulo de Azevedo Sodré (n. 25/07/1901, Rio de Janeiro/RJ; f. 31/01/1975, Vassouras/RJ), membro da Academia Nacional de Medicina (cadeira 31, patrono Antônio Augusto de Azevedo Sodré); a biografia da ANM o dá como filho de José Paulo de Azevedo Sodré e D. Isabel Alves Sodré (≠ Yeda Baião) e sobrinho de Antônio Augusto — datas e filiação a confirmar."
   },
   {
     "id": "a186",
@@ -3111,5 +3111,377 @@
     "geracao": 0,
     "genero": "M",
     "notas": "Filho de João José Barbosa Quental (n. 06/01/1906, Rio de Janeiro/RJ; f. 02/1965) e Dulce Maria de San Tiago Dantas (n. 17/08/1914, Recife/PE; f. 27/03/1972, Rio de Janeiro/RJ). Outra cônjuge indicada no site: Maria Helena Rossi (n. 1939, Rio de Janeiro/RJ), com filhos Dulce Maria Rossi Quental (n. 1960, RJ) e Alexandre Rossi Quental (n. 1962, RJ)."
+  },
+  {
+    "id": "a204",
+    "nome_completo": "José Paulo de Azevedo Sodré (1825)",
+    "nascimento": "27/06/1825, Itaboraí/RJ",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Cândida Rosa Ribeiro de Almeida",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M",
+    "notas": "Fazendeiro e coronel. Casou em Maricá/RJ com Cândida Rosa Ribeiro (n. 04/09/1831, Maricá/RJ). Filiação não informada. PROVÁVEL MESMO RAMO do José Paulo de Azevedo Sodré (1º do nome) do site Memória de Família — ligação não confirmada. NÃO confundir com José Paulo de Azevedo Sodré (2º do nome), José Paulo de Azevedo Sodré Neto (3º do nome) nem com o médico José Paulo de Azevedo Sodré (1901–1975)."
+  },
+  {
+    "id": "a205",
+    "nome_completo": "Cândida Rosa Ribeiro de Almeida",
+    "nascimento": "04/09/1831, Maricá/RJ",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "José Paulo de Azevedo Sodré (1825)",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F",
+    "notas": "Também grafada Cândida Ribeiro de Almeida Sodré (ANM) e Cândida Rosa Ribeiro (parentesco.com.br)."
+  },
+  {
+    "id": "a206",
+    "nome_completo": "Antônio Cândido de Azevedo Sodré",
+    "nascimento": "10/09/1856, Maricá/RJ",
+    "falecimento": null,
+    "pais": [
+      "José Paulo de Azevedo Sodré (1825)",
+      "Cândida Rosa Ribeiro de Almeida"
+    ],
+    "conjuge": "Helena Ferreira Porto",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Casou em 30/07/1888, em Porto Alegre/RS, com Helena Ferreira Porto (n. 17/09/1872, Rio de Janeiro/RJ), filha de José Ferreira Porto (n. 15/08/1807, Santo Antônio da Patrulha/RS; f. 29/12/1881, Porto Alegre/RS) e Eugenia Marcondes Jobim (n. 11/11/1831, Barra Mansa/RJ); neta materna do conselheiro José Martins da Cruz Jobim (n. 26/02/1802, Rio Pardo/RS; f. 23/08/1878, Rio de Janeiro/RJ), senador do Império pelo Espírito Santo (1851–1878)."
+  },
+  {
+    "id": "a207",
+    "nome_completo": "Helena Ferreira Porto",
+    "nascimento": "17/09/1872, Rio de Janeiro/RJ",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Antônio Cândido de Azevedo Sodré",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "F"
+  },
+  {
+    "id": "a208",
+    "nome_completo": "Antônio Augusto de Azevedo Sodré",
+    "nascimento": "13/12/1864, Fazenda Caboclo, Maricá/RJ",
+    "falecimento": "01/02/1929, Quitandinha, Petrópolis/RJ",
+    "pais": [
+      "José Paulo de Azevedo Sodré (1825)",
+      "Cândida Rosa Ribeiro de Almeida"
+    ],
+    "conjuge": "Luzia Salles",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira) + ANM (Academia Nacional de Medicina)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Médico, professor e político. Formou-se em 1885; com 21 anos tirou 1º lugar no concurso de professor, mas não foi nomeado por ser “criança demais para ser professor”; repetiu o 1º lugar em 1886. Fundou o Brazil Médico (1887). Casou em 1889 com D. Luzia Sales, neta do Visconde de Mauá e do Barão de Irapuá. Presidente da Academia Nacional de Medicina (1905–1907), patrono da cadeira 31. Prefeito do Distrito Federal de 06/05/1916 a 15/01/1917 — instituiu as feiras livres, criou o serviço médico escolar e a merenda; renunciou por não ter o orçamento aceito. NÃO confundir com os homônimos anteriores do ramo de José Paulo (1825)."
+  },
+  {
+    "id": "a209",
+    "nome_completo": "Luzia Salles",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Antônio Augusto de Azevedo Sodré",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira) + ANM (Academia Nacional de Medicina)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "F",
+    "notas": "Também grafada Luiza Salles. Neta do Visconde de Mauá e do Barão de Irapuá."
+  },
+  {
+    "id": "a210",
+    "nome_completo": "Alcindo de Azevedo Sodré",
+    "nascimento": "30/11/1895, Porto Alegre/RS",
+    "falecimento": "16/03/1952, Petrópolis/RJ",
+    "pais": [
+      "Antônio Cândido de Azevedo Sodré",
+      "Helena Ferreira Porto"
+    ],
+    "conjuge": "Zulmira de Azevedo Sodré",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira) + ANM (Academia Nacional de Medicina)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M",
+    "notas": "Advogado (1916) e médico (1921). Mentor e primeiro diretor do Museu Imperial de Petrópolis, inaugurado em 16/03/1943. Casou com a prima legítima Zulmira de Azevedo Sodré."
+  },
+  {
+    "id": "a211",
+    "nome_completo": "Zulmira de Azevedo Sodré",
+    "nascimento": null,
+    "falecimento": "Petrópolis/RJ",
+    "pais": [
+      "Antônio Augusto de Azevedo Sodré",
+      "Luzia Salles"
+    ],
+    "conjuge": "Alcindo de Azevedo Sodré",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira) + ANM (Academia Nacional de Medicina)",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "F",
+    "notas": "Nascida no Rio de Janeiro/RJ. Filha de Antônio Augusto de Azevedo Sodré e Luiza Salles; prima legítima de Alcindo."
+  },
+  {
+    "id": "a212",
+    "nome_completo": "Marília de Azevedo Sodré",
+    "nascimento": "03/01/1925, Petrópolis/RJ",
+    "falecimento": null,
+    "pais": [
+      "Alcindo de Azevedo Sodré",
+      "Zulmira de Azevedo Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F",
+    "notas": "Oficial de Chancelaria do Itamaraty; serviu em Paris entre 1970 e 1990. Solteira. Faleceu em Copacabana, Rio de Janeiro/RJ."
+  },
+  {
+    "id": "a213",
+    "nome_completo": "Celina de Azevedo Sodré",
+    "nascimento": "13/03/1926, Petrópolis/RJ",
+    "falecimento": null,
+    "pais": [
+      "Alcindo de Azevedo Sodré",
+      "Zulmira de Azevedo Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F"
+  },
+  {
+    "id": "a214",
+    "nome_completo": "Gilda de Azevedo Sodré",
+    "nascimento": "29/08/1928, Petrópolis/RJ",
+    "falecimento": null,
+    "pais": [
+      "Alcindo de Azevedo Sodré",
+      "Zulmira de Azevedo Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F"
+  },
+  {
+    "id": "a215",
+    "nome_completo": "Rosa Maria de Azevedo Sodré",
+    "nascimento": "25/09/1930, Petrópolis/RJ",
+    "falecimento": null,
+    "pais": [
+      "Alcindo de Azevedo Sodré",
+      "Zulmira de Azevedo Sodré"
+    ],
+    "conjuge": "Antônio Carlos Noronha Portella",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "F",
+    "notas": "Faleceu no Rio de Janeiro/RJ. Casou em Petrópolis, por volta de 1950, com Antônio Carlos Noronha Portella (n. 27/04/1928, Petrópolis/RJ; f. 19/02/2008, Petrópolis/RJ), advogado, vereador (1951–1955), deputado estadual, jornalista e editor; fundou em 1954 o “Diário de Petrópolis”, vendido em 1972 à família Carneiro Dias."
+  },
+  {
+    "id": "a216",
+    "nome_completo": "Antônio Carlos Noronha Portella",
+    "nascimento": "27/04/1928, Petrópolis/RJ",
+    "falecimento": "19/02/2008, Petrópolis/RJ",
+    "pais": null,
+    "conjuge": "Rosa Maria de Azevedo Sodré",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 3,
+    "genero": "M",
+    "notas": "Advogado, vereador em Petrópolis (1951–1955), deputado estadual, jornalista e editor; fundou o “Diário de Petrópolis” (1954)."
+  },
+  {
+    "id": "a217",
+    "nome_completo": "Carlos Sodré Portella",
+    "nascimento": "1951, Petrópolis/RJ",
+    "falecimento": null,
+    "pais": [
+      "Antônio Carlos Noronha Portella",
+      "Rosa Maria de Azevedo Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 4,
+    "genero": "M"
+  },
+  {
+    "id": "a218",
+    "nome_completo": "Alcindo Sodré Portella",
+    "nascimento": "1953, Petrópolis/RJ",
+    "falecimento": null,
+    "pais": [
+      "Antônio Carlos Noronha Portella",
+      "Rosa Maria de Azevedo Sodré"
+    ],
+    "conjuge": "Luciane Guimarães",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 4,
+    "genero": "M"
+  },
+  {
+    "id": "a219",
+    "nome_completo": "Luciane Guimarães",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Alcindo Sodré Portella",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 4,
+    "genero": "F"
+  },
+  {
+    "id": "a220",
+    "nome_completo": "Luis Paulo Guimarães Portella",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "Alcindo Sodré Portella",
+      "Luciane Guimarães"
+    ],
+    "conjuge": null,
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 5,
+    "genero": "M"
+  },
+  {
+    "id": "a221",
+    "nome_completo": "Fábio de Azevedo Sodré",
+    "nascimento": "24/09/1891, Rio de Janeiro/RJ",
+    "falecimento": "03/09/1967, Rio de Janeiro/RJ",
+    "pais": [
+      "Antônio Augusto de Azevedo Sodré"
+    ],
+    "conjuge": null,
+    "fonte": "Wikipédia (pt) — biografia + ANM",
+    "confiabilidade": "confirmada",
+    "geracao": 2,
+    "genero": "M",
+    "notas": "Médico neuropsiquiatra e político. Filho de Antônio Augusto de Azevedo Sodré; bisneto do Visconde de Mauá. Deputado estadual (1915–1922) e deputado federal constituinte pelo Rio de Janeiro (1934). Mãe não indicada na fonte."
+  },
+  {
+    "id": "a222",
+    "nome_completo": "Maria Rosa Sodré Sandoval",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Antônio Madeira Brandão",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F",
+    "notas": "Família Sodré Sandoval, de Oeiras/PI — ramo sem ligação identificada com os demais Sodré. Filiação não informada."
+  },
+  {
+    "id": "a223",
+    "nome_completo": "Antônio Madeira Brandão",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Maria Rosa Sodré Sandoval",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M"
+  },
+  {
+    "id": "a224",
+    "nome_completo": "Rosa Maria Sodré Sandoval Castello Branco",
+    "nascimento": "28/07/1829, Oeiras/PI",
+    "falecimento": "06/09/1856, Teresina/PI",
+    "pais": [
+      "Maria Rosa Sodré Sandoval",
+      "Antônio Madeira Brandão"
+    ],
+    "conjuge": "Lourenço Antônio Marreiros de Castello Branco",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "F",
+    "notas": "Casou em 08/01/1846, em Oeiras, com seu tio Lourenço Antônio Marreiros de Castello Branco."
+  },
+  {
+    "id": "a225",
+    "nome_completo": "Lourenço Antônio Marreiros de Castello Branco",
+    "nascimento": "1809, Oeiras/PI",
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Rosa Maria Sodré Sandoval Castello Branco",
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Tio e marido de Rosa Maria Sodré Sandoval Castello Branco."
+  },
+  {
+    "id": "a226",
+    "nome_completo": "Anna Carolina Violante Sodré Menezes Castello Branco",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": [
+      "Maria Rosa Sodré Sandoval",
+      "Antônio Madeira Brandão"
+    ],
+    "conjuge": null,
+    "fonte": "Parentesco.com.br (Edgardo Pires Ferreira)",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "F"
+  },
+  {
+    "id": "a227",
+    "nome_completo": "Anacleto Pereira Sodré",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Laura Rosa Brandão",
+    "fonte": "Wikipédia (pt) — biografia (Raimundo Sodré)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "M",
+    "notas": "Pai do cantor e compositor Raimundo Sodré. Ramo de Ipirá/BA — ligação com os demais Sodré não identificada."
+  },
+  {
+    "id": "a228",
+    "nome_completo": "Laura Rosa Brandão",
+    "nascimento": null,
+    "falecimento": null,
+    "pais": null,
+    "conjuge": "Anacleto Pereira Sodré",
+    "fonte": "Wikipédia (pt) — biografia (Raimundo Sodré)",
+    "confiabilidade": "confirmada",
+    "geracao": 0,
+    "genero": "F"
+  },
+  {
+    "id": "a229",
+    "nome_completo": "Raimundo Sodré",
+    "nascimento": "23/07/1947, Ipirá/BA",
+    "falecimento": null,
+    "pais": [
+      "Anacleto Pereira Sodré",
+      "Laura Rosa Brandão"
+    ],
+    "conjuge": null,
+    "fonte": "Wikipédia (pt) — biografia",
+    "confiabilidade": "confirmada",
+    "geracao": 1,
+    "genero": "M",
+    "notas": "Cantor e compositor; nome completo Raimundo Nonato Pereira Sodré. Ficou nacionalmente conhecido com “A Massa” (Festival da Nova MPB 80), disco de ouro."
   }
 ]
