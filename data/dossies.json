@@ -1,0 +1,60 @@
+{
+ "francisco pereira sodre": {
+  "titulo": "Francisco Pereira Sodré — 1º Barão de Alagoinhas",
+  "secoes": [
+   {
+    "titulo": "Quem foi",
+    "texto": "Senhor de engenho em Cachoeira, Bahia. Recebeu o título de 1º Barão de Alagoinhas em 26/04/1879. Casou em 10/02/1834 com Cora Coutinho Sodré, filha do médico, deputado e ministro José Lino Coutinho. Morreu em Salvador em 28/09/1882; o inventário foi aberto em abril de 1883."
+   },
+   {
+    "titulo": "Os engenhos e o inventário de 1883",
+    "texto": "Era dono dos engenhos São José do Açu e Campina, no Iguape. O inventário de 1883 (monte-mór de 150:897$301) foi aberto pelo filho mais velho, Jerônimo Sodré Pereira. No engenho Campina havia casa-grande (8 contos), enfermaria, arados, casa de purgar, tachos, fornos e maquinário a vapor (8 contos), senzalas avaliadas em 500$000 e a capela de N. Sra. de Guadalupe (2.500$000), onde se faziam casamentos, batismos e sepultamentos de escravos e libertos. As louças e talheres de ouro e prata valiam quase 1.500$000 — o mesmo que Gabriel e Eurico, escravos de 19 e 21 anos do Barão."
+   },
+   {
+    "titulo": "Cora Coutinho Sodré (1819–1880)",
+    "texto": "Filha do médico, deputado e ministro José Lino Coutinho (1786–1836) com a poetisa Ildefonsa Laura César. Criada por preceptora, recebeu cerca de 61 cartas do pai até a véspera do casamento com o Barão, publicadas em 1849 por João Gualberto de Passos como \"Cartas sobre a educação de Cora\". Morreu em 25/04/1880, na freguesia do Iguape."
+   },
+   {
+    "titulo": "Família e descendência",
+    "texto": "Filho do coronel Francisco Maria Sodré Pereira e de Maria Ana de Meneses; neto de Francisco Álvaro Sodré Pereira e Maria Josefa Teodora de Ataíde. Teve 11 filhos; 7 identificados nos registros: Maria Leopoldina Sodré Muniz, Jerônimo Sodré Pereira, José Lino Coutinho Sodré Pereira, Maria Sodré Pereira, Rita Pereira Sodré, Henrique Sodré Pereira (da França) e Edgard Sodré. Faltam identificar 4."
+   },
+   {
+    "titulo": "Divergências nas fontes",
+    "texto": "A Wikipédia registra 3 filhos no infobox e 11 no corpo do artigo; a data de nascimento também varia entre as fontes (26/04/1818)."
+   }
+  ],
+  "fontes": [
+   {
+    "rotulo": "Nobres Baianos — Barão de Alagoinhas (dissertação de Clíssio Santos Santana, 2014)",
+    "url": "https://nobresbaianos.wordpress.com/003-barao-de-alagoinhas/"
+   },
+   {
+    "rotulo": "Geneall — Francisco Pereira Sodré, 1º Barão de Alagoinhas",
+    "url": "https://geneall.net/B/pt/nome/54536/francisco-pereira-sodre-1o-barao-de-alagoinhas/"
+   },
+   {
+    "rotulo": "Wikipédia — Francisco Pereira Sodré",
+    "url": "https://pt.wikipedia.org/wiki/Francisco_Pereira_Sodr%C3%A9"
+   }
+  ]
+ },
+ "cora cesar coutinho": {
+  "titulo": "Cora Coutinho Sodré (1819–1880)",
+  "secoes": [
+   {
+    "titulo": "Quem foi",
+    "texto": "Filha do médico, deputado e ministro José Lino Coutinho (1786–1836) com a poetisa Ildefonsa Laura César, nascida entre 1819 e 1821. Criada por preceptora, recebeu cerca de 61 cartas do pai até a véspera do casamento com o Barão de Alagoinhas, em 10/02/1834. As cartas foram publicadas em 1849 por João Gualberto de Passos com o título \"Cartas sobre a educação de Cora\"."
+   },
+   {
+    "titulo": "Família",
+    "texto": "Casou com Francisco Pereira Sodré (Barão de Alagoinhas) em 10/02/1834. Morreu em 25/04/1880, na freguesia do Iguape. Teve 11 filhos."
+   }
+  ],
+  "fontes": [
+   {
+    "rotulo": "Wikipédia — Cora Coutinho Sodré",
+    "url": "https://pt.wikipedia.org/wiki/Cora_Coutinho_Sodr%C3%A9"
+   }
+  ]
+ }
+}
