@@ -685,7 +685,17 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
     return bs>=0.6?best:null;
   }
   function conjList(r){ if(!r.conjuge) return []; return Array.isArray(r.conjuge)?r.conjuge:[r.conjuge]; }
+  function splitEvent(s){ if(!s) return {date:'',rest:''}; var m=String(s).match(/^(\d{2}\/\d{2}\/\d{4}|\d{4})\s*,?\s*(.*)$/); return m?{date:m[1],rest:(m[2]||'').trim()}:{date:'',rest:String(s)}; }
   function kidsOf(r){ return (childrenBy&&childrenBy.get(norm(r.nome_completo)))||[]; }
+  /* a nota antiga do card pode repetir datas/cônjuge que já foram para o card; tira o que é redundante */
+  function usefulNote(note, rec){
+    if(!note) return '';
+    var s=note;
+    conjList(rec).forEach(function(c){ s=s.split(c).join(' '); });
+    [rec.nascimento, rec.falecimento].forEach(function(v){ if(!v) return; s=s.split(v).join(' '); var ev=splitEvent(v); if(ev.date) s=s.split(ev.date).join(' '); if(ev.rest) s=s.split(ev.rest).join(' '); });
+    s=s.replace(/[\u00d7\u00b7,;:]/g,' ').replace(/\b[nf]\./g,' ').replace(/\s+/g,' ').trim();
+    return s.length>=4?note:'';
+  }
 
   function row(label,val){ return '<div class="m-row"><span class="m-label">'+label+'</span><span class="m-val">'+val+'</span></div>'; }
 
@@ -694,18 +704,17 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
     elSub.textContent = rec&&rec.confiabilidade?('Confiabilidade: '+rec.confiabilidade):'';
     var html='';
     if(rec){
-      if(rec.nascimento) html+=row('Nascimento', esc(rec.nascimento));
-      if(rec.falecimento) html+=row('Falecimento', esc(rec.falecimento));
+      /* datas e cônjuge já estão no card — aqui só o que o card não mostra */
+      var ob=splitEvent(rec.falecimento);
+      if(ob.rest) html+=row('Local do óbito', esc(ob.rest));
       var pais=(rec.pais||[]).filter(Boolean);
       if(pais.length) html+=row('Pais', esc(pais.join(' e ')));
-      var cj=conjList(rec);
-      if(cj.length) html+=row('Cônjuge', esc(cj.join(' e ')));
       var kk=kidsOf(rec);
       if(kk.length) html+=row('Filhos', esc(kk.map(function(k){return k.nome_completo;}).join(', '))+' ('+kk.length+')');
       if(rec.fonte) html+=row('Fonte', esc(rec.fonte));
     }
     if(rec&&rec.notas) html+='<div class="m-notas">'+esc(rec.notas)+'</div>';
-    else if(note) html+='<div class="m-notas">'+esc(note)+'</div>';
+    else if(note){ var un=rec?usefulNote(note,rec):note; if(un) html+='<div class="m-notas">'+esc(un)+'</div>'; }
     elBody.innerHTML=html||'<div class="m-notas">Sem informações adicionais registradas.</div>';
     overlay.classList.add('open'); overlay.setAttribute('aria-hidden','false');
     document.body.style.overflow='hidden';
@@ -736,20 +745,11 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
         if(noteEl) noteEl.remove();
         var f='';
         if(rec.nascimento) f+='n. '+rec.nascimento;
-        if(rec.falecimento) f+=(f?' · ':'')+'f. '+rec.falecimento;
+        var obd=splitEvent(rec.falecimento).date; if(obd) f+=(f?' · ':'')+'f. '+obd;
         if(f) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(f)+'</div>');
-        var parts=[];
-        var pais=(rec.pais||[]).filter(Boolean);
-        if(pais.length) parts.push('<span class="kin-label">pais:</span> '+esc(pais.join(' e ')));
+        /* card: só nome, datas e cônjuge — o resto vai para o modal */
         var cj=conjList(rec);
-        if(cj.length) parts.push('<span class="kin-label">cônjuge:</span> '+esc(cj.join(' e ')));
-        var kk=kidsOf(rec);
-        if(kk.length){
-          var names=kk.map(function(k){return k.nome_completo;});
-          var shown=names.slice(0,4).join(', ')+(names.length>4?'…':'');
-          parts.push('<span class="kin-label">filhos:</span> '+esc(shown)+' ('+kk.length+')');
-        }
-        if(parts.length) card.insertAdjacentHTML('beforeend','<div class="child-kin">'+parts.join(' · ')+'</div>');
+        if(cj.length) card.insertAdjacentHTML('beforeend','<div class="child-kin"><span class="kin-label">cônjuge:</span> '+esc(cj.join(' e '))+'</div>');
       }
     });
   });
