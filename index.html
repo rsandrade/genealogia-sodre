@@ -124,8 +124,12 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 .m-row:last-child{border-bottom:0}
 .m-label{flex:0 0 7.5rem;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-muted)}
 .m-val{flex:1;color:var(--ink)}
+.sibling-group{position:relative}
+.group-info-btn{position:absolute;top:.15rem;right:.1rem;width:1.5rem;height:1.5rem;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--parchment);color:var(--ink-muted);font-family:'Playfair Display',serif;font-size:.78rem;font-weight:700;font-style:italic;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.45;transition:opacity .2s ease,color .2s ease,border-color .2s ease}
+.sibling-group:hover .group-info-btn{opacity:1}
+.group-info-btn:hover,.group-info-btn:focus-visible{opacity:1;color:var(--gold);border-color:var(--gold);outline:none}
 .m-notas{margin-top:.9rem;padding:.8rem .9rem;background:var(--parchment-deep);border-left:3px solid var(--gold);border-radius:var(--radius);line-height:1.45;color:var(--ink-light)}
-@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}}
+@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}.group-info-btn{width:2.2rem;height:2.2rem;font-size:.9rem}}
 </style>
 </head>
 <body>
@@ -699,6 +703,23 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
 
   function row(label,val){ return '<div class="m-row"><span class="m-label">'+label+'</span><span class="m-val">'+val+'</span></div>'; }
 
+  function parseNote(note){
+    var out={birth:'',death:'',spouse:''};
+    String(note||'').split(/\s+·\s+/).forEach(function(p){
+      var m=p.match(/^n\.\s*(.+)$/i); if(m&&!out.birth){out.birth=m[1];return;}
+      m=p.match(/^f\.\s*(.+)$/i); if(m&&!out.death){out.death=m[1];return;}
+      m=p.match(/^[×xX]\s*(.+)$/); if(m&&!out.spouse){out.spouse=m[1];return;}
+    });
+    return out;
+  }
+  function openGroupModal(title, text, subtitle){
+    elNome.textContent=title;
+    elSub.textContent=(subtitle===undefined?'Sobre este ramo':subtitle);
+    elBody.innerHTML='<div class="m-notas">'+esc(text).replace(/\n/g,'<br>')+'</div>';
+    overlay.classList.add('open'); overlay.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    closeBtn.focus();
+  }
   function openModal(name, rec, note){
     elNome.textContent = rec?rec.nome_completo:name;
     elSub.textContent = rec&&rec.confiabilidade?('Confiabilidade: '+rec.confiabilidade):'';
@@ -750,7 +771,45 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
         /* card: só nome, datas e cônjuge — o resto vai para o modal */
         var cj=conjList(rec);
         if(cj.length) card.insertAdjacentHTML('beforeend','<div class="child-kin"><span class="kin-label">cônjuge:</span> '+esc(cj.join(' e '))+'</div>');
+      } else if(noteEl){
+        /* sem registro no JSON: aproveita datas/cônjuge escritos na nota e manda o resto para o modal */
+        var pb=parseNote(note);
+        var nf='';
+        if(pb.birth) nf+='n. '+pb.birth;
+        if(pb.death){ var dd=splitEvent(pb.death).date; if(dd) nf+=(nf?' · ':'')+'f. '+dd; }
+        if(nf) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(nf)+'</div>');
+        if(pb.spouse) card.insertAdjacentHTML('beforeend','<div class="child-kin"><span class="kin-label">cônjuge:</span> '+esc(pb.spouse)+'</div>');
+        noteEl.remove();
       }
+    });
+    /* subtítulo do grupo (fonte, observações) sai da vista e vai para o modal do ramo */
+    document.querySelectorAll('.sibling-group').forEach(function(g){
+      var subs=[].slice.call(g.querySelectorAll('.sibling-group-sub'));
+      if(!subs.length) return;
+      var txt=subs.map(function(s){return (s.innerText||'').replace(/\s+\n\s+/g,'\n').trim();}).filter(Boolean).join('\n');
+      if(!txt) return;
+      var hdr=g.querySelector('.sibling-group-header');
+      var title=hdr?hdr.textContent.replace(/\s+/g,' ').trim():'Ramo';
+      var b=document.createElement('button');
+      b.type='button'; b.className='group-info-btn'; b.textContent='i'; b.title='Sobre este ramo';
+      b.setAttribute('aria-label','Sobre este ramo: '+title);
+      b.addEventListener('click', function(ev){ ev.stopPropagation(); openGroupModal(title, txt); });
+      g.insertBefore(b, g.firstChild);
+      subs.forEach(function(s){ s.remove(); });
+    });
+    /* blocos "person" do tronco/ancestrais prováveis: nome + i, detalhes no modal */
+    document.querySelectorAll('.person').forEach(function(p){
+      var dets=[].slice.call(p.querySelectorAll('.person-detail'));
+      if(!dets.length) return;
+      var ttl=(p.querySelector('.person-name')||{}).textContent||'';
+      ttl=ttl.trim();
+      var txt=dets.map(function(d){return d.innerText.trim();}).join('\n');
+      var b=document.createElement('button');
+      b.type='button'; b.className='card-info-btn'; b.textContent='i'; b.title='Mais informações';
+      b.setAttribute('aria-label','Informações sobre '+(ttl||'esta pessoa'));
+      b.addEventListener('click', function(ev){ ev.stopPropagation(); openGroupModal(ttl, txt, ''); });
+      p.appendChild(b);
+      dets.forEach(function(d){ d.remove(); });
     });
   });
 })();
