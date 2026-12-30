@@ -103,6 +103,29 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 .nav-btn{display:inline-block;padding:0.6rem 1.5rem;background:var(--gold);color:var(--parchment);border-radius:var(--radius);font-family:'Cormorant Garamond',serif;font-size:1.1rem;letter-spacing:0.08em;text-decoration:none;transition:all 0.2s;border:1px solid transparent}
 .nav-btn:hover{background:var(--ink);color:var(--parchment);border-color:var(--ink);transform:translateY(-1px);box-shadow:0 4px 12px rgba(44,24,16,0.15)}
 .nav-btn.active{background:var(--ink);color:var(--parchment);border-color:var(--ink);font-weight:600;cursor:default;pointer-events:none}
+
+/* ===== Modal de informações por pessoa (ⓘ no card) ===== */
+.child-card{position:relative}
+.child-card .child-name{padding-right:1.5rem}
+.card-info-btn{position:absolute;top:0.5rem;right:0.55rem;width:1.55rem;height:1.55rem;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--parchment);color:var(--ink-muted);font-family:'Playfair Display',serif;font-size:0.78rem;font-weight:700;font-style:italic;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.55;transition:opacity .2s ease,color .2s ease,border-color .2s ease}
+.child-card:hover .card-info-btn{opacity:1}
+.card-info-btn:hover,.card-info-btn:focus-visible{opacity:1;color:var(--gold);border-color:var(--gold);outline:none}
+.child-facts{font-size:.98rem;color:var(--ink-light);margin-top:.2rem}
+.child-kin{font-size:.95rem;color:var(--ink-muted);font-style:italic;margin-top:.2rem;line-height:1.35}
+.kin-label{font-style:normal;color:var(--ink-light);opacity:.85}
+.modal-overlay{position:fixed;inset:0;background:rgba(30,20,14,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:1000}
+.modal-overlay.open{display:flex}
+.modal-box{background:var(--parchment);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 24px 60px rgba(30,20,14,.35);max-width:620px;width:100%;max-height:86vh;overflow:auto;padding:1.5rem 1.7rem 1.3rem;position:relative;font-size:.95rem}
+.modal-box h2{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:.2rem;padding-right:2rem}
+.modal-close{position:absolute;top:.6rem;right:.7rem;width:1.9rem;height:1.9rem;border:1px solid var(--line);border-radius:50%;background:var(--parchment);color:var(--ink-muted);font-size:1.15rem;line-height:1;cursor:pointer}
+.modal-close:hover{color:var(--hypothetical);border-color:var(--hypothetical)}
+.modal-sub{font-size:.85rem;color:var(--ink-muted);font-style:italic;margin-bottom:1rem}
+.m-row{display:flex;gap:.6rem;padding:.32rem 0;border-bottom:1px dotted var(--line-faint)}
+.m-row:last-child{border-bottom:0}
+.m-label{flex:0 0 7.5rem;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-muted)}
+.m-val{flex:1;color:var(--ink)}
+.m-notas{margin-top:.9rem;padding:.8rem .9rem;background:var(--parchment-deep);border-left:3px solid var(--gold);border-radius:var(--radius);line-height:1.45;color:var(--ink-light)}
+@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}}
 </style>
 </head>
 <body>
@@ -584,6 +607,15 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 </p>
 </footer>
 
+<div class="modal-overlay" id="pessoaModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="pessoaModalNome">
+    <button class="modal-close" type="button" aria-label="Fechar">×</button>
+    <h2 id="pessoaModalNome"></h2>
+    <div class="modal-sub" id="pessoaModalSub"></div>
+    <div id="pessoaModalBody"></div>
+  </div>
+</div>
+
 <script>
 document.querySelectorAll('.cousin-tier').forEach(el=>{
 let down=false,startX,scrollLeft;
@@ -597,5 +629,131 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
 });
 </script>
 
+
+<script>
+/* Modal de informações por pessoa: o card mostra só nome, datas e ligações;
+   todo o resto (notas, fonte, confiabilidade, filhos completos) abre no ⓘ. */
+(function(){
+  var overlay=document.getElementById('pessoaModal');
+  if(!overlay) return;
+  var elNome=document.getElementById('pessoaModalNome');
+  var elSub=document.getElementById('pessoaModalSub');
+  var elBody=document.getElementById('pessoaModalBody');
+  var closeBtn=overlay.querySelector('.modal-close');
+  var records=null, childrenBy=null;
+
+  function norm(s){return (s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[\u201c\u201d"']/g,'').replace(/\s+/g,' ').trim();}
+  function toks(s){return new Set(norm(s).replace(/[():]/g,' ').split(' ').filter(Boolean));}
+  function stripParens(s){return (s||'').replace(/\s*\(.*?\)\s*/g,' ');}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+  function load(){
+    if(records) return Promise.resolve(records);
+    return fetch('data/membros_encontrados.json',{cache:'no-store'}).then(function(r){return r.json();}).catch(function(){return [];}).then(function(list){
+      records=list||[];
+      childrenBy=new Map();
+      records.forEach(function(r){(r.pais||[]).forEach(function(p){
+        var k=norm(p);
+        if(!childrenBy.has(k)) childrenBy.set(k,[]);
+        childrenBy.get(k).push(r);
+      });});
+      return records;
+    });
+  }
+  function findRec(name){
+    if(!records||!records.length) return null;
+    var k=norm(name), i;
+    for(i=0;i<records.length;i++) if(norm(records[i].nome_completo)===k) return records[i];
+    var pm=name.match(/\(([^)]+)\)/);
+    var pn=pm?norm(pm[1]):'';
+    // Qualificadores entre parênteses distinguem homônimos (filho, neto, conselheiro...):
+    // não deixar casar com o ascendente de mesmo nome.
+    var disamb=['filho','filha','neto','neta','do nome','conselheiro','coronel','padre','bispo','medico','medica','jr'];
+    if(pn && disamb.some(function(w){return pn.indexOf(w)>=0;})) return null;
+    var base=norm(stripParens(name));
+    for(i=0;i<records.length;i++) if(norm(records[i].nome_completo)===base) return records[i];
+    var tb=toks(name), best=null, bs=0;
+    records.forEach(function(r){
+      var tc=toks(r.nome_completo);
+      if(!tc.size||!tb.size) return;
+      var inter=0; tb.forEach(function(t){ if(tc.has(t)) inter++; });
+      var j=inter/(tb.size+tc.size-inter);
+      var rn=norm(r.nome_completo);
+      if(base.length>=5){ var bt=base.split(' ').length, rt=rn.split(' ').length; if(rn.indexOf(base)===0 && rt<=bt+1) j=Math.max(j,0.8); }
+      if(j>bs){bs=j;best=r;}
+    });
+    return bs>=0.6?best:null;
+  }
+  function conjList(r){ if(!r.conjuge) return []; return Array.isArray(r.conjuge)?r.conjuge:[r.conjuge]; }
+  function kidsOf(r){ return (childrenBy&&childrenBy.get(norm(r.nome_completo)))||[]; }
+
+  function row(label,val){ return '<div class="m-row"><span class="m-label">'+label+'</span><span class="m-val">'+val+'</span></div>'; }
+
+  function openModal(name, rec, note){
+    elNome.textContent = rec?rec.nome_completo:name;
+    elSub.textContent = rec&&rec.confiabilidade?('Confiabilidade: '+rec.confiabilidade):'';
+    var html='';
+    if(rec){
+      if(rec.nascimento) html+=row('Nascimento', esc(rec.nascimento));
+      if(rec.falecimento) html+=row('Falecimento', esc(rec.falecimento));
+      var pais=(rec.pais||[]).filter(Boolean);
+      if(pais.length) html+=row('Pais', esc(pais.join(' e ')));
+      var cj=conjList(rec);
+      if(cj.length) html+=row('Cônjuge', esc(cj.join(' e ')));
+      var kk=kidsOf(rec);
+      if(kk.length) html+=row('Filhos', esc(kk.map(function(k){return k.nome_completo;}).join(', '))+' ('+kk.length+')');
+      if(rec.fonte) html+=row('Fonte', esc(rec.fonte));
+    }
+    if(rec&&rec.notas) html+='<div class="m-notas">'+esc(rec.notas)+'</div>';
+    else if(note) html+='<div class="m-notas">'+esc(note)+'</div>';
+    elBody.innerHTML=html||'<div class="m-notas">Sem informações adicionais registradas.</div>';
+    overlay.classList.add('open'); overlay.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    closeBtn.focus();
+  }
+  function closeModal(){
+    overlay.classList.remove('open'); overlay.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+  }
+  closeBtn.addEventListener('click', closeModal);
+  overlay.addEventListener('click', function(e){ if(e.target===overlay) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape'&&overlay.classList.contains('open')) closeModal(); });
+
+  load().then(function(){
+    document.querySelectorAll('.child-card').forEach(function(card){
+      var nameEl=card.querySelector('.child-name');
+      var noteEl=card.querySelector('.child-note');
+      var name=nameEl?nameEl.textContent.trim():'';
+      var note=noteEl?noteEl.textContent.trim():'';
+      var rec=findRec(name);
+      var btn=document.createElement('button');
+      btn.type='button'; btn.className='card-info-btn'; btn.textContent='i';
+      btn.setAttribute('aria-label','Informações sobre '+(name||'esta pessoa'));
+      btn.title='Mais informações';
+      btn.addEventListener('click', function(ev){ ev.stopPropagation(); openModal(name, rec, note); });
+      card.appendChild(btn);
+      if(rec){
+        if(noteEl) noteEl.remove();
+        var f='';
+        if(rec.nascimento) f+='n. '+rec.nascimento;
+        if(rec.falecimento) f+=(f?' · ':'')+'f. '+rec.falecimento;
+        if(f) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(f)+'</div>');
+        var parts=[];
+        var pais=(rec.pais||[]).filter(Boolean);
+        if(pais.length) parts.push('<span class="kin-label">pais:</span> '+esc(pais.join(' e ')));
+        var cj=conjList(rec);
+        if(cj.length) parts.push('<span class="kin-label">cônjuge:</span> '+esc(cj.join(' e ')));
+        var kk=kidsOf(rec);
+        if(kk.length){
+          var names=kk.map(function(k){return k.nome_completo;});
+          var shown=names.slice(0,4).join(', ')+(names.length>4?'…':'');
+          parts.push('<span class="kin-label">filhos:</span> '+esc(shown)+' ('+kk.length+')');
+        }
+        if(parts.length) card.insertAdjacentHTML('beforeend','<div class="child-kin">'+parts.join(' · ')+'</div>');
+      }
+    });
+  });
+})();
+</script>
 </body>
 </html>
