@@ -106,7 +106,9 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 
 /* ===== Modal de informações por pessoa (ⓘ no card) ===== */
 .child-card{position:relative}
-.child-card .child-name{padding-right:1.5rem}
+.child-card .child-name{padding-right:0}
+.child-card{padding-right:2.6rem}
+.sibling-group-header{padding:0 1.9rem}
 .card-info-btn{position:absolute;top:0.5rem;right:0.55rem;width:1.55rem;height:1.55rem;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--parchment);color:var(--ink-muted);font-family:'Playfair Display',serif;font-size:0.78rem;font-weight:700;font-style:italic;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:.55;transition:opacity .2s ease,color .2s ease,border-color .2s ease}
 .child-card:hover .card-info-btn{opacity:1}
 .card-info-btn:hover,.card-info-btn:focus-visible{opacity:1;color:var(--gold);border-color:var(--gold);outline:none}
@@ -137,7 +139,7 @@ footer{text-align:center;padding:4.3rem 3.5rem;border-top:1px solid var(--line);
 .m-fontes a{display:block;font-size:.92rem;color:var(--gold);line-height:1.45;margin-bottom:.2rem;word-break:break-word}
 .m-fonte-t{font-size:.92rem;color:var(--ink-light);line-height:1.45}
 .m-notas{margin-top:.9rem;padding:.8rem .9rem;background:var(--parchment-deep);border-left:3px solid var(--gold);border-radius:var(--radius);line-height:1.45;color:var(--ink-light)}
-@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}.group-info-btn{width:2.2rem;height:2.2rem;font-size:.9rem}}
+@media (max-width:600px){.modal-box{padding:1.2rem 1.1rem}.m-row{flex-direction:column;gap:.1rem}.m-label{flex:none}.child-card{padding-right:3.4rem}.sibling-group-header{padding:0 2.8rem}.card-info-btn{width:2.75rem;height:2.75rem;font-size:1rem}.group-info-btn{width:2.2rem;height:2.2rem;font-size:.9rem}}
 </style>
 </head>
 <body>
@@ -709,6 +711,19 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
   function conjList(r){ if(!r.conjuge) return []; return Array.isArray(r.conjuge)?r.conjuge:[r.conjuge]; }
   function splitEvent(s){ if(!s) return {date:'',rest:''}; var m=String(s).match(/^(\d{2}\/\d{2}\/\d{4}|\d{4})\s*,?\s*(.*)$/); return m?{date:m[1],rest:(m[2]||'').trim()}:{date:'',rest:String(s)}; }
   function kidsOf(r){ return (childrenBy&&childrenBy.get(norm(r.nome_completo)))||[]; }
+  function siblingsOf(r){
+    var pais=(r.pais||[]).filter(Boolean);
+    if(!pais.length||!childrenBy) return [];
+    var out=[], seen={};
+    pais.forEach(function(p){
+      (childrenBy.get(norm(p))||[]).forEach(function(c){
+        if(c===r) return;
+        if(seen[c.nome_completo]) return;
+        seen[c.nome_completo]=1; out.push(c);
+      });
+    });
+    return out;
+  }
   /* a nota antiga do card pode repetir datas/cônjuge que já foram para o card; tira o que é redundante */
   function usefulNote(note, rec){
     if(!note) return '';
@@ -722,11 +737,13 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
   function row(label,val){ return '<div class="m-row"><span class="m-label">'+label+'</span><span class="m-val">'+val+'</span></div>'; }
 
   function parseNote(note){
-    var out={birth:'',death:'',spouse:''};
+    var out={birth:'',death:'',spouse:'',kids:0};
     String(note||'').split(/\s+·\s+/).forEach(function(p){
       var m=p.match(/^n\.\s*(.+)$/i); if(m&&!out.birth){out.birth=m[1];return;}
       m=p.match(/^f\.\s*(.+)$/i); if(m&&!out.death){out.death=m[1];return;}
       m=p.match(/^[×xX]\s*(.+)$/); if(m&&!out.spouse){out.spouse=m[1];return;}
+      m=p.match(/^casad[oa]\s+com\s+(.+)$/i); if(m&&!out.spouse){out.spouse=m[1];return;}
+      m=p.match(/^(\d+)\s+filhos?\b/i); if(m){out.kids=+m[1];return;}
     });
     return out;
   }
@@ -759,7 +776,9 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
       var pais=(rec.pais||[]).filter(Boolean);
       if(pais.length) html+=row('Pais', esc(pais.join(' e ')));
       var kk=kidsOf(rec);
-      if(kk.length) html+=row('Filhos', esc(kk.map(function(k){return k.nome_completo;}).join(', '))+' ('+kk.length+')');
+      if(kk.length) html+=row('Filhos', esc(kk.map(function(k){return k.nome_completo;}).join(', ')));
+      var sib=siblingsOf(rec);
+      if(sib.length) html+=row('Irmãos', esc(sib.map(function(k){return k.nome_completo;}).join(', ')));
       if(rec.fonte) html+=row('Fonte', esc(rec.fonte));
     }
     var dos=findDossier(name, rec);
@@ -811,17 +830,23 @@ el.addEventListener('touchmove',e=>{if(!down)return;const x=e.touches[0].pageX-e
         if(rec.nascimento) f+='n. '+rec.nascimento;
         var obd=splitEvent(rec.falecimento).date; if(obd) f+=(f?' · ':'')+'f. '+obd;
         if(f) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(f)+'</div>');
-        /* card: só nome, datas e cônjuge — o resto vai para o modal */
-        var cj=conjList(rec);
-        if(cj.length) card.insertAdjacentHTML('beforeend','<div class="child-kin"><span class="kin-label">cônjuge:</span> '+esc(cj.join(' e '))+'</div>');
+        /* card: só nome, datas, cônjuge e nº de filhos — o resto vai para o modal */
+        var cj=conjList(rec), kk=kidsOf(rec), kin=[];
+        if(cj.length) kin.push('<span class="kin-label">cônjuge:</span> '+esc(cj.join(' e ')));
+        if(kk.length) kin.push(kk.length+(kk.length===1?' filho':' filhos'));
+        if(kin.length) card.insertAdjacentHTML('beforeend','<div class="child-kin">'+kin.join(' · ')+'</div>');
       } else if(noteEl){
         /* sem registro no JSON: aproveita datas/cônjuge escritos na nota e manda o resto para o modal */
         var pb=parseNote(note);
+        if(!pb.spouse){ var dos0=findDossier(name,null); if(dos0&&dos0.conjuge) pb.spouse=dos0.conjuge; }
         var nf='';
         if(pb.birth) nf+='n. '+pb.birth;
         if(pb.death){ var dd=splitEvent(pb.death).date; if(dd) nf+=(nf?' · ':'')+'f. '+dd; }
         if(nf) card.insertAdjacentHTML('beforeend','<div class="child-facts">'+esc(nf)+'</div>');
-        if(pb.spouse) card.insertAdjacentHTML('beforeend','<div class="child-kin"><span class="kin-label">cônjuge:</span> '+esc(pb.spouse)+'</div>');
+        var kin2=[];
+        if(pb.spouse) kin2.push('<span class="kin-label">cônjuge:</span> '+esc(pb.spouse));
+        if(pb.kids) kin2.push(pb.kids+(pb.kids===1?' filho':' filhos'));
+        if(kin2.length) card.insertAdjacentHTML('beforeend','<div class="child-kin">'+kin2.join(' · ')+'</div>');
         noteEl.remove();
       }
     });
