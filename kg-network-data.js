@@ -1612,7 +1612,7 @@ const NODES_DATA = [
       "dates": "",
       "category": "confirmed",
       "generation": 0,
-      "note": "Tataravó informada de Bianca de Jesus Sodré · fonte: memória oral (Ricardo Sodré Andrade, jul 2026)",
+      "note": "Tataravó informada de Bianca de Jesus Sodré · fonte: Memória oral do núcleo familiar (jul 2026)",
       "spouse": null
     }
   },
